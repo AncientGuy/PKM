@@ -1,3 +1,5 @@
+# [2026-12-27](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-27.md) ... OpenWALDO, open weights, and the community that is not a tax — a 2027 plan for the open-source AI commons, and the twelve ways it fights with my own philosophy
+
 # [2026-12-13](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-13.md) Multi-plexing facets of thinking and developing great proficiency in herdr best practices
 
 # [2026-12-12](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-12.md) ... measuring, calibrating, reflecting upon other days ... v2 of all six exercise days, exercise as a measurement or calibration discipline
