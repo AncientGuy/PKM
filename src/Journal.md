@@ -1,3 +1,5 @@
+# [2026-12-29](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-29.md) ... Just-in-time software and the self-improving pipeline: recursive self-improvement for personal agentic CI/CD, and the prompt-injection literature that maps its attack surface
+
 # [2026-12-27](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-27.md) ... OpenWALDO, open weights, and the community that is not a tax — a 2027 plan for the open-source AI commons, and the twelve ways it fights with my own philosophy
 
 # [2026-12-13](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-13.md) Multi-plexing facets of thinking and developing great proficiency in herdr best practices
