@@ -24,19 +24,22 @@ That asymmetry is the largest untouched piece of engineering left, and 2027 is t
 
 **Models are ammunition. Toolchains are logistics. This repository builds logistics** - and the ammunition is the part every competitor replaces each quarter, which is why none of it is the subject.
 
-## The three refusals, in the plainest words available
+## The four refusals, in the plainest words available
 
 | Refused | Because |
 |---|---|
+| **The leash of features** | a feature is not a gift to the user; it is how a vendor keeps him — a victim of complexity and unmaintainability he is helpless against. Complexity is not a product, it is a leash — see [the leash thesis](journal/2026-12-29.md) |
 | **The rear-view mirror** — surveys of software packages, comparisons of LLM models, "state of the art in 2026" | a model is ammunition and a package is a consumable; neither is a toolchain, and the news about them is a purchase, not information |
 | **The trend as discovery mechanism** | if the feed found it for you, you paid for the finding, and what you bought was the feeling of being current |
 | **The artefact that cannot be built** | a beautiful model, a drawing nobody can construct from, a plan with no gate. **A deliverable that no one can execute is a screenshot** |
 
-**What is left after those three refusals is the work:** toolchains, processes, gates, corpora, and the compiled artefact at the end.
+**What is left after those four refusals is the work:** toolchains, processes, gates, corpora, and the compiled artefact at the end.
 
 ## The leash: why the feature list is a business model
 
 **Features are not how a user wins; features are how a vendor keeps a user** — a victim of complexity and unmaintainability he is helpless against. The industry and the VCs of Silicon Valley have told him for forty years that he is too damned stupid to understand, maintain, or repair his own stuff, so he must enslave himself and pay for BOGUS complexity that only the Valley braintrust — or the deep-state imbeciles around DC — can understand. **Complexity is not a product. It is a leash, and the user is the one on it.** The full case — Wirth's *A Plea for Lean Software*, the Pascal → Modula-2 → Oberon ladder, the debloating and reproducibility numbers, and the way off the leash — is [the 2026-12-29 journal entry](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-29.md).
+
+The expert who tells a man he cannot read the Word for himself and the vendor who tells him he cannot read his own machine sell the same proposition: *you are too stupid; pay us to understand it for you.* *Ye are bought with a price; be not ye the servants of men* ([1 Corinthians 7:23](https://www.bibleref.com/1-Corinthians/7/1-Corinthians-7-23.html)). The same leash in models is the closed weight: a weight you cannot hold is a license to be revoked, a price to be raised, and a corpus you filled for somebody else's moat. **The open-weight rule is the leash thesis applied to AI.**
 
 ## The rule that is not up for debate
 
@@ -101,6 +104,7 @@ The full table is §16 of [the stitching paper](plans/2027-01-stitching-paper-de
 | [`plans/`](plans/) | the working papers: intent, geometry, stitching, the open-weight position, the six-day training papers, the 52-week agendas |
 | [`src/`](src/) + [`book.toml`](book.toml) | the mdBook: `journal/`, `Manifesto.md`, PARA structure |
 | [`journal/`](journal/) | one file per date, the raw log |
+| [the leash thesis](journal/2026-12-29.md) | why features are how a vendor keeps a user: Wirth's RADICAL simplification, just-in-time code, the attack surface |
 | [`lyrics/`](lyrics/) | the dub-poetry corpus and the Suno prompts (110 songs, 100 style prompts, 25 Russian wilderness songs) |
 | [`formerREADME.md`](formerREADME.md) | the previous front page, kept rather than deleted |
 | `book/` | the built site — generated, not edited |

@@ -2,7 +2,7 @@
 
 **Mark Bruns · 2026-12-24 · working draft, updated monthly**
 
-**Cross-reference:** the standard these opportunities serve is in [100-taste-measures.md](100-taste-measures.md); the folder entry point is [README.md](README.md).
+**Cross-reference:** the standard these opportunities serve is in [100-taste-measures.md](100-taste-measures.md); the folder entry point is [README.md](README.md); and the leash thesis these opportunities are aimed at breaking is [the 2026-12-29 journal entry](../journal/2026-12-29.md).
 
 A standing survey [and will be update every week or so] of what now exists in agentic systems that I can be grateful for and exploit: the pi.dev and herdr ecosystem, Omarchy, OpenRouter and open-weight models, Hugging Face releases, and the consequential arXiv pre-prints. Gratitude here is not a feeling; it is an inventory taken with a ledger. Each entry says what exists, what it simplifies, the move to make, and whether the move is now or watch.
 
