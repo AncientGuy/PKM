@@ -701,6 +701,6 @@ A man who can say those four and write six numbers has done Friday. Everything e
 
 **Songs**
 
-- #6 «Проклят человек» (Jeremiah 17:5,7); #11 «Часть моя вовек» (Psalm 73:26); #24 «Ему расти, мне умаляться» (John 3:30). In `lyrics/2026-12-10-25-russian-wilderness-songs.md`.
+- #6 «Проклят человек» (Jeremiah 17:5,7); #11 «Часть моя вовек» (Psalm 73:26); #24 «Ему расти, мне умаляться» (John 3:30). In `meloncave.github.io/lyrics/2026-12-10-25-russian-wilderness-songs.md`.
 
 **Personal measurements to be labelled as such if this is ever circulated:** the six-number Friday card, the penny-first ladder, the twelve-commitment ceiling, the ten-predictions-a-year rule, and the finding that a Friday which feels exciting has probably gone wrong.

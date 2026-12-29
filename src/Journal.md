@@ -141,7 +141,7 @@ The audio's home is Suno, and it stays there. The words needed a home and did no
 
 Nothing else gets built now. Suno Premier is already paid for, so a render costs credits and not money — but it costs the best hour of the day, and the last two days spent 35 renders there. Freeze the corpus at 46. No new render of a lyric until it has been played through twice, and no new lyric until the index exists. Then one song goes through the actual pipeline: a bed, a spoken take, a walk mix, and a listen that is not an audition.
 
-**Exception already made, 2026-11-30:** ten new lyrics were written against this song as the root — fasting, solitude, prayer and abstinence as healing, one scripture each, dub and beat register. They live in [`lyrics/2026-11-30-ten-dub-songs-fasting-solitude-prayer.md`](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/lyrics/2026-11-30-ten-dub-songs-fasting-solitude-prayer.md), outside `src`, so they are in the repo and not on the site. That is ten new lyrics before the index exists; the freeze holds from the moment the index is written, or it does not hold at all.
+**Exception already made, 2026-11-30:** ten new lyrics were written against this song as the root — fasting, solitude, prayer and abstinence as healing, one scripture each, dub and beat register. They live in [`meloncave.github.io/lyrics/2026-11-30-fasting_solitude_prayer_abstinence_as_healing.md`](https://github.com/MelonCave/meloncave.github.io/blob/main/lyrics/2026-11-30-fasting_solitude_prayer_abstinence_as_healing.md), outside `src`, so they are in the repo and not on the site. That is ten new lyrics before the index exists; the freeze holds from the moment the index is written, or it does not hold at all.
 
 ## Purge of the warming frame, 2026-11-30
 

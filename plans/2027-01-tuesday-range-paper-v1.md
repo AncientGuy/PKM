@@ -8,7 +8,7 @@
 
 *Citations marked **[verify]** need checking before this circulates. Where a practitioner's doctrine is summarised, that is my reading of his work, not a quotation.*
 
-> **Aside, from the songs.** *«Будь мудр, как змий, и прост, как голубь»* — be wise as a serpent and harmless as a dove. The whole of Tuesday is in that line: the wisdom is the measurement, the harmlessness is the refusal. (Song #17, `lyrics/2026-12-10-25-russian-wilderness-songs.md`.) And for the legal frame, #20: *«Не надейтесь на князей»* — do not hope in princes.
+> **Aside, from the songs.** *«Будь мудр, как змий, и прост, как голубь»* — be wise as a serpent and harmless as a dove. The whole of Tuesday is in that line: the wisdom is the measurement, the harmlessness is the refusal. (Song #17, `meloncave.github.io/lyrics/2026-12-10-25-russian-wilderness-songs.md`.) And for the legal frame, #20: *«Не надейтесь на князей»* — do not hope in princes.
 
 ---
 
@@ -735,6 +735,6 @@ A man who can say those four, do them, and write the six numbers has done Tuesda
 
 **Songs**
 
-- #17 «Мудры, как змии» — Matthew 10:16; #20 «Не надейтесь на князей» — Psalm 145:3. In `lyrics/2026-12-10-25-russian-wilderness-songs.md`.
+- #17 «Мудры, как змии» — Matthew 10:16; #20 «Не надейтесь на князей» — Psalm 145:3. In `meloncave.github.io/lyrics/2026-12-10-25-russian-wilderness-songs.md`.
 
 **Personal measurements to be labelled as such if this is ever circulated:** the six-number Tuesday card, the dry-first ladder, the stop drill, and the rule that the group never sets the pace.

@@ -483,7 +483,7 @@ recall_day30, gem_score, verdict, notes
 
 ## Appendix E · Twelve prompts to run first
 
-Chosen from the 100 in `lyrics/style_prompts.md` so that each tests a different cell of the grid rather than a different mood. Run them in this order, four draws each, and score on the gem rubric.
+Chosen from the 100 in `meloncave.github.io/lyrics/style_prompts.md` so that each tests a different cell of the grid rather than a different mood. Run them in this order, four draws each, and score on the gem rubric.
 
 | # | From | Cell it tests | Why this one |
 |---|---|---|---|

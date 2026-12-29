@@ -541,6 +541,6 @@ A man who can say those four has stopped accumulating practices and started runn
 
 **Songs**
 
-- #23 «Ожидает более стражи» (Psalm 130:6), #3 «Сиди и молчи» (Lamentations 3:26–28), #25 «Остановитесь и познайте» (Psalm 46:10). In `lyrics/2026-12-10-25-russian-wilderness-songs.md`.
+- #23 «Ожидает более стражи» (Psalm 130:6), #3 «Сиди и молчи» (Lamentations 3:26–28), #25 «Остановитесь и познайте» (Psalm 46:10). In `meloncave.github.io/lyrics/2026-12-10-25-russian-wilderness-songs.md`.
 
 **Personal measurements to be labelled as such if this is ever circulated:** the ordering claim (sleep → Monday, breath → Wednesday, standing → the floor), the four experiments N1–N4 including the null, and the rule that an expectation is written before the change.

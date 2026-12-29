@@ -722,6 +722,6 @@ A man who can say those four and write five numbers has done Thursday. Everythin
 
 **Songs**
 
-- #5 «Лукаво сердце» (Jeremiah 17:9); #7 «Не верьте другу» (Micah 7:5–7); #8 «Он знал, что в человеке» (John 2:24–25). In `lyrics/2026-12-10-25-russian-wilderness-songs.md`.
+- #5 «Лукаво сердце» (Jeremiah 17:9); #7 «Не верьте другу» (Micah 7:5–7); #8 «Он знал, что в человеке» (John 2:24–25). In `meloncave.github.io/lyrics/2026-12-10-25-russian-wilderness-songs.md`.
 
 **Personal measurements to be labelled as such if this is ever circulated:** the five-number Thursday card, the consent protocol, the resistance ceilings, the release drills, and the rule that the tap is drilled before the lock.

@@ -105,7 +105,7 @@ The full table is §16 of [the stitching paper](plans/2027-01-stitching-paper-de
 | [`src/`](src/) + [`book.toml`](book.toml) | the mdBook: `journal/`, `Manifesto.md`, PARA structure |
 | [`journal/`](journal/) | one file per date, the raw log |
 | [the leash thesis](journal/2026-12-29.md) | why features are how a vendor keeps a user: Wirth's RADICAL simplification, just-in-time code, the attack surface |
-| [`lyrics/`](lyrics/) | the dub-poetry corpus and the Suno prompts (110 songs, 100 style prompts, 25 Russian wilderness songs) |
+| [`lyrics/`](lyrics/) | pointer only: the live lyric corpus — the song sets, style prompts, the 52 health-week files, and the 320 one-a-day ortho lyrics — is at [meloncave.github.io/lyrics](https://github.com/MelonCave/meloncave.github.io/tree/main/lyrics) (moved 2026-12-29) |
 | [`formerREADME.md`](formerREADME.md) | the previous front page, kept rather than deleted |
 | `book/` | the built site — generated, not edited |
 
