@@ -18,6 +18,8 @@ second draft, the fourth project, the hedged sentence, the meeting, the gadget w
 never uses, the assistant that flatters, the institution offering the shortcut. Almost nobody can
 pay that price, which is why almost nobody lives this way.
 
+**The leash, and why TASTE is a fight:** features are not how a user wins; features are how a vendor keeps a user — a victim of complexity and unmaintainability he is helpless against. The full working-out of that thesis against the software estate, Wirth's *A Plea for Lean Software*, and the just-in-time pipeline is [the 2026-12-29 journal entry](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-29.md).
+
 **Taste is a test, not a preference.** Ask it of anything: would the Universe do it this way? If a
 thing has one reason to exist and nothing left to remove, it passes. If it needs a paragraph to
 explain why it is there, it is junk.

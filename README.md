@@ -34,6 +34,10 @@ That asymmetry is the largest untouched piece of engineering left, and 2027 is t
 
 **What is left after those three refusals is the work:** toolchains, processes, gates, corpora, and the compiled artefact at the end.
 
+## The leash: why the feature list is a business model
+
+**Features are not how a user wins; features are how a vendor keeps a user** — a victim of complexity and unmaintainability he is helpless against. The industry and the VCs of Silicon Valley have told him for forty years that he is too damned stupid to understand, maintain, or repair his own stuff, so he must enslave himself and pay for BOGUS complexity that only the Valley braintrust — or the deep-state imbeciles around DC — can understand. **Complexity is not a product. It is a leash, and the user is the one on it.** The full case — Wirth's *A Plea for Lean Software*, the Pascal → Modula-2 → Oberon ladder, the debloating and reproducibility numbers, and the way off the leash — is [the 2026-12-29 journal entry](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-29.md).
+
 ## The rule that is not up for debate
 
 **No closed-weight model does any work in this repository.** Not Anthropic, not OpenAI, not any of their resellers, not "just for this one hard task". Open weights, served through OpenRouter, driven by `pi.dev` inside `herdr` with the panes multiplexed. The reasoning, the evidence and the falsifiers are in [the open-weight position](plans/2027-01-open-weight-position.md).

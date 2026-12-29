@@ -20,6 +20,13 @@ I resolve to DO LESS and to expect that my agents do far, far, far, far, FAR mor
 
 ***Read the [100 measures of TASTE](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/taste/100-taste-measures.md)*** for the standard: do less, be less tolerant of stupidity — especially my own — and refuse every junky human design that needed a paragraph to justify its existence. ***Keep the [Agentic Opportunities: a Gratitude Register](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/taste/agentic-opportunities-gratitude-register.md)*** for what now exists to exploit — pi.dev, herdr, Omarchy, OpenRouter and the open-weight models, Hugging Face releases, consequential arXiv pre-prints — with a now-or-watch verdict on all 100 areas. ***Start at the [TASTE folder README](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/taste/README.md)*** for the whole of it: the standard, the measures, and the register. If an agent did not do the work, the work was not simplified — the waste just got a new coat of paint.
 
+
+## ***THE LEASH: WHY AGGRESSIVELY SIMPLIFYING IS FOLLOWING CHRIST***
+
+***FEATURES ARE NOT HOW A USER WINS; FEATURES ARE HOW A VENDOR KEEPS A USER — a victim of complexity and unmaintainability he is helpless against.*** The software industry and the VCs of Silicon Valley have told him for forty years that he is too damned stupid to understand, maintain, or repair his own stuff, so he must enslave himself and pay for BOGUS complexity that only the Valley braintrust — or the deep-state imbeciles around DC — can understand. **Complexity is not a product. It is a leash, and the user is the one on it.**
+
+**Comfort is the leash's sales pitch, and following Christ is the refusal of it.** The cross is not an argument for the easy way; it is the destruction of every argument for comfort — and that is why I simplify aggressively: fewer features, fewer layers, fewer lines, fewer dependencies, programs written for a human reader, a system that one person can understand, maintain and repair. Read [the 2026-12-29 working note — Just-in-time software, RADICAL simplification, and the self-improving pipeline](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-29.md) for Wirth's *A Plea for Lean Software*, the Pascal → Modula-2 → Oberon ladder, the 2026 debloating and reproducibility numbers, and the way off the leash.
+
 --- 
 
 # GRATEFULLY LOOKING FORWARD
