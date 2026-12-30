@@ -1,6 +1,6 @@
 # /taste
 
-**v0.4, pre-1.0.** Prompt not right yet.
+**v0.4, pre-1.0.** Prompt not right yet ... WTF, Chrome?
 
 **TASTE is the recognition of the way the Universe is actually built, and the refusal to live any
 other way.** The Universe is designed on extremely simple, austere principles — a handful of laws,
