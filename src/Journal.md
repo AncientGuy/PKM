@@ -1,6 +1,6 @@
 # Journal
 
-**Dated lab notebook — newest first. Only the last three months are listed here (2026-10-01 → 2026-12-30); every earlier entry remains one file per date in [`journal/`](https://github.com/MarkBruns/MarkBruns.github.io/tree/main/journal).**
+**Dated lab notebook — newest first. Recent entries are listed here; every earlier entry remains one file per date in [`journal/`](https://github.com/MarkBruns/MarkBruns.github.io/tree/main/journal).**
 
 ## Current — the thesis
 
@@ -9,7 +9,7 @@
 - **2026-12-27** — [OpenWALDO, open weights, and the community that is not a tax](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-27.md) — the open-source AI commons plan; the DeepSeek archive.
 - **2026-12-13** — [Multi-plexing facets of thinking and developing great proficiency in herdr best practices](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-13.md).
 
-## The rest of the last three months — newest first
+## Recent entries — newest first
 
 | Date | Entry |
 |---|---|
@@ -26,12 +26,7 @@
 | 2026-11-21 | [The Living Agentic Book — 42-session build sprint](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-21.md) |
 | 2026-11-16 | [Hand-Writing a State-Machine Agent](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-16.md) |
 | 2026-11-13 | [40-session Observability Engineering For Multi-Agent Harness Engineering](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-13.md) |
-| 2026-11-04 | [Yarn Berry, Cloudflare Workers Builds, and the low-friction path — why the mdBook site needs Yarn 4.18](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-04.md) |
-| 2026-11-03 | [OpenRouter, LangSmith, Nous Research and Cloudflare — pi.dev against Hermes, and the models that cost less](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-03.md) |
-| 2026-11-02 | [Reviewing PARA and BASB — context engineering](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-02.md) |
-| 2026-11-01 | [Reading the docs, setting the budgets, laying out the agenda](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-01.md) |
-| 2026-10-02 | [LangChain and LangGraph for a personal knowledge system — three weekend goals and a six-week schedule](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-10-02.md) |
 
 ## Earlier
 
-Every entry before 2026-10-01 remains in [`journal/`](https://github.com/MarkBruns/MarkBruns.github.io/tree/main/journal) — one file per date; nothing is deleted.
+Every entry earlier than the table — one file per date — remains in [`journal/`](https://github.com/MarkBruns/MarkBruns.github.io/tree/main/journal); nothing is deleted.
