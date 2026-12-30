@@ -26,11 +26,11 @@
 | 2026-11-21 | [The Living Agentic Book — 42-session build sprint](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-21.md) |
 | 2026-11-16 | [Hand-Writing a State-Machine Agent](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-16.md) |
 | 2026-11-13 | [40-session Observability Engineering For Multi-Agent Harness Engineering](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-13.md) |
-| 2026-11-04 | [2026-11-04](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-04.md) |
-| 2026-11-03 | [2026-11-03](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-03.md) |
-| 2026-11-02 | [2026-11-02](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-02.md) |
-| 2026-11-01 | [2026-11-01](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-01.md) |
-| 2026-10-02 | [2026-10-02](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-10-02.md) |
+| 2026-11-04 | [Yarn Berry, Cloudflare Workers Builds, and the low-friction path — why the mdBook site needs Yarn 4.18](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-04.md) |
+| 2026-11-03 | [OpenRouter, LangSmith, Nous Research and Cloudflare — pi.dev against Hermes, and the models that cost less](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-03.md) |
+| 2026-11-02 | [Reviewing PARA and BASB — context engineering](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-02.md) |
+| 2026-11-01 | [Reading the docs, setting the budgets, laying out the agenda](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-11-01.md) |
+| 2026-10-02 | [LangChain and LangGraph for a personal knowledge system — three weekend goals and a six-week schedule](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-10-02.md) |
 
 ## Earlier
 
