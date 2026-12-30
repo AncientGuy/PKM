@@ -1,3 +1,5 @@
+# [2026-12-30](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-30.md) ... How about the dumbfuck-ectomy of CloudKernelOS?!! — kernel-assisted debloating and layout randomization for shared libraries (K-Polarizer, ICSE 2026, and the 40 papers around it)
+
 # [2026-12-29](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-29.md) ... THE LEASH — features are how a vendor keeps a user — Just-in-time software, RADICAL simplification (Wirth), and the self-improving pipeline: recursive self-improvement for personal agentic CI/CD, and the prompt-injection attack surface
 
 # [2026-12-27](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-27.md) ... OpenWALDO, open weights, and the community that is not a tax — a 2027 plan for the open-source AI commons, and the twelve ways it fights with my own philosophy
