@@ -30,7 +30,15 @@
 
 | Read this | What it is |
 |---|---|
-| [2026-12-30 — How about the dumbfuck-ectomy of CloudKernelOS?!!](journal/2026-12-30.md) · [2026-12-29](journal/2026-12-29.md) · [2026-12-27](journal/2026-12-27.md) | the three current entries |
+| [2026-12-30 — How about the dumbfuck-ectomy of CloudKernelOS?!!](journal/2026-12-30.md) | kernel-assisted debloating; K-Polarizer; the DeepSeek lesson; 41 papers |
+| [2026-12-29 — Just-in-time software, RADICAL simplification, and the self-improving pipeline](journal/2026-12-29.md) | the leash thesis; Wirth; RSIBench; the attack surface |
+| [2026-12-27 — OpenWALDO, open weights, and the community that is not a tax](journal/2026-12-27.md) | the open-source AI commons plan; the DeepSeek archive |
+| [2026-12-13 — Multi-plexing facets of thinking and herdr best practices](journal/2026-12-13.md) | the herdr backgrounder: parallel facets, panes, the workspace as cognition |
+| [2026-12-11 — Muay Thai Bag as an Instrument](journal/2026-12-11.md) | the heavy bag as a verifiable training instrument — for old senile geezers |
+| [2026-12-10 — Ten Thousand Credits a Month ... generative music as a behavioural instrument](journal/2026-12-10.md) | the n-of-1 generative-music programme |
+| [2026-12-09 — Metacognition, Thinking About Thinking](journal/2026-12-09.md) | metacognition operationalised through daily journaling |
+| [2026-11-26 — Causal.Engineering — strategic backgrounder](journal/2026-11-26.md) | causal engineering; provenance; the paper trail |
+| [2026-11-13 — 40-session Observability Engineering for Multi-Agent Harness Engineering](journal/2026-11-13.md) | observability for the agent harness |
 | [`taste/README.md`](taste/README.md) · [`taste/100-taste-measures.md`](taste/100-taste-measures.md) | the standard, and 100 measures with a done-when test each |
 | [`plans/`](plans/) · [`journal/`](journal/) | the four working papers; one file per date, the raw log |
 
