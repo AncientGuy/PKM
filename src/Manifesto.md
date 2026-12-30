@@ -33,6 +33,8 @@ I resolve to DO LESS and to expect that my agents do far, far, far, far, FAR mor
 
 Read [the 2026-12-29 working note — Just-in-time software, RADICAL simplification, and the self-improving pipeline](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-29.md) for Wirth's *A Plea for Lean Software*, the Pascal → Modula-2 → Oberon ladder, the 2026 debloating and reproducibility numbers, and the way off the leash.
 
+**The dumbfuck-ectomy** — [the 2026-12-30 working note: How about the dumbfuck-ectomy of CloudKernelOS?!!](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-30.md) — is the same thesis in the machine: K-Polarizer's kernel-assisted page-cache debloating and load-time layout randomization (76.1% gadget reduction on musl-libc), the DeepSeek lesson (sparse activation, compressed KV cache, closer to metal, recursive self-improvement tightened for the task), and why the developer never has to forget what he already knows.
+
 --- 
 
 # GRATEFULLY LOOKING FORWARD

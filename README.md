@@ -39,7 +39,7 @@ That asymmetry is the largest untouched piece of engineering left, and 2027 is t
 
 **Features are not how a user wins; features are how a vendor keeps a user** — a victim of complexity and unmaintainability he is helpless against. The industry and the VCs of Silicon Valley have told him for forty years that he is too damned stupid to understand, maintain, or repair his own stuff, so he must enslave himself and pay for BOGUS complexity that only the Valley braintrust — or the deep-state imbeciles around DC — can understand. **Complexity is not a product. It is a leash, and the user is the one on it.** The full case — Wirth's *A Plea for Lean Software*, the Pascal → Modula-2 → Oberon ladder, the debloating and reproducibility numbers, and the way off the leash — is [the 2026-12-29 journal entry](https://github.com/MarkBruns/MarkBruns.github.io/blob/main/journal/2026-12-29.md).
 
-The expert who tells a man he cannot read the Word for himself and the vendor who tells him he cannot read his own machine sell the same proposition: *you are too stupid; pay us to understand it for you.* *Ye are bought with a price; be not ye the servants of men* ([1 Corinthians 7:23](https://www.bibleref.com/1-Corinthians/7/1-Corinthians-7-23.html)). The same leash in models is the closed weight: a weight you cannot hold is a license to be revoked, a price to be raised, and a corpus you filled for somebody else's moat. **The open-weight rule is the leash thesis applied to AI.** **One Spirit, not a diversity of features:** I do not value the diversity of extra features; I value the one SAME SPIRIT of imitating Jesus Christ — FOLLOW THE MAN ([1 Corinthians 12:4](https://www.bibleref.com/1-Corinthians/12/1-Corinthians-12-4.html); [Matthew 4:19](https://www.bibleref.com/Matthew/4/Matthew-4-19.html)).
+The expert who tells a man he cannot read the Word for himself and the vendor who tells him he cannot read his own machine sell the same proposition: *you are too stupid; pay us to understand it for you.* *Ye are bought with a price; be not ye the servants of men* ([1 Corinthians 7:23](https://www.bibleref.com/1-Corinthians/7/1-Corinthians-7-23.html)). The same leash in models is the closed weight: a weight you cannot hold is a license to be revoked, a price to be raised, and a corpus you filled for somebody else's moat. **The open-weight rule is the leash thesis applied to AI.** The technical follow-on is [the dumbfuck-ectomy of CloudKernelOS (2026-12-30)](journal/2026-12-30.md). **One Spirit, not a diversity of features:** I do not value the diversity of extra features; I value the one SAME SPIRIT of imitating Jesus Christ — FOLLOW THE MAN ([1 Corinthians 12:4](https://www.bibleref.com/1-Corinthians/12/1-Corinthians-12-4.html); [Matthew 4:19](https://www.bibleref.com/Matthew/4/Matthew-4-19.html)).
 
 ## The rule that is not up for debate
 
@@ -105,6 +105,7 @@ The full table is §16 of [the stitching paper](plans/2027-01-stitching-paper-de
 | [`src/`](src/) + [`book.toml`](book.toml) | the mdBook: `journal/`, `Manifesto.md`, PARA structure |
 | [`journal/`](journal/) | one file per date, the raw log |
 | [the leash thesis](journal/2026-12-29.md) | why features are how a vendor keeps a user: Wirth's RADICAL simplification, just-in-time code, the attack surface |
+| [the dumbfuck-ectomy of CloudKernelOS (2026-12-30)](journal/2026-12-30.md) | K-Polarizer's kernel-assisted debloating and layout randomization for shared libraries; the DeepSeek lesson; the forty-paper lineage |
 | [`lyrics/`](lyrics/) | pointer only: the live lyric corpus — the song sets, style prompts, the 52 health-week files, and the 320 one-a-day ortho lyrics — is at [meloncave.github.io/lyrics](https://github.com/MelonCave/meloncave.github.io/tree/main/lyrics) (moved 2026-12-29) |
 | [`formerREADME.md`](formerREADME.md) | the previous front page, kept rather than deleted |
 | `book/` | the built site — generated, not edited |
@@ -118,9 +119,7 @@ The full table is §16 of [the stitching paper](plans/2027-01-stitching-paper-de
 
 ## Status
 
-**Revision 0.1, 2026-12-12** — still revision 0. Three changes since 0.0, all on the same day: the fifth bet and the rule that carries it; the objective restated as **compile multi-plexed intentions by building tools that build tools**; and the common objective block that now opens every document in `plans/`, so no paper can drift into being about the 2026 landscape instead of the 2027 work.
-
-The plan is scheduled to be wrong: **revision one lands 18 December, revision two on 25 December, revision three on 31 December** — one per week, each a real revision. On 1 January 2027 the work starts with a fourth version and the first three in the bin. Each of those revisions rewrites one working paper in full.
+**Current as of 2026-12-30.** The four working papers in [`plans/`](plans/) are at revision 0.1; the 2027 year opens 1 January 2027. What is current on this page: the four refusals, the leash, the open-weight rule, the four working papers, and the three most recent journal entries ([2026-12-30](journal/2026-12-30.md), [2026-12-29](journal/2026-12-29.md), [2026-12-27](journal/2026-12-27.md)).
 
 **Convention used throughout:** every external claim carries a tier — **A** confident, **B** exists-verify, **C** the class is certain and the instance is a search target, **D** closed comparator. No link has been fetched unless the paper says so; the tiers exist so that a reader can check rather than trust.
 
