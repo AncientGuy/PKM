@@ -35,7 +35,7 @@
             const path_to_root = "../../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../../searchindex-cac36e04.js";
+            window.path_to_searchindex_js = "../../searchindex-4afda456.js";
         </script>
         <!-- Start loading toc.js asap -->
         <script src="../../toc-1cd264ee.js"></script>
@@ -253,7 +253,7 @@
 <strong>Quote.</strong> GPT-3’s title as a sentence: <em>“Language Models are Few-Shot Learners.”</em>
 <strong>Teaching.</strong> Before agents had tools, they had examples: the few-shot prompt was the first harness, and its design — which examples, in what order, in what format — is still the highest-leverage knob in the field. Notice that choosing exemplars is curation, and curation is where a builder’s judgment enters a system that is otherwise bought by the token. The <em>yes/no</em> line you wrote is a promise to your future self. Volume this week is the gratitude practice: ten papers, one of which you will keep.</p>
 <h3 id="week-3--chain-of-thought-prompting"><a class="header" href="#week-3--chain-of-thought-prompting">Week 3 · Chain-of-Thought Prompting</a></h3>
-<p><strong>Craft work — capacity week.</strong> Wei et al., <em>Chain-of-Thought Prompting</em> (2201.11903), read end to end before the session ends — the examples <em>are</em> the method, so read the example boxes hardest. Confusion breaks the set, not time.
+<p><strong>Craft work — capacity week.</strong> Wei et al., <em>Chain-of-Thought Prompting</em> (<a href="https://arxiv.org/pdf/2201.11903">2201.11903</a>), read end to end before the session ends — the examples <em>are</em> the method, so read the example boxes hardest. Confusion breaks the set, not time.
 <strong>Hinge practice — “The Copy.”</strong> Copy the prompt template by hand, including the “let’s think step by step” trigger. Say what each part does.
 <strong>Concept.</strong> Show the work, and the model learns to show the work.
 <strong>Quote.</strong> From the paper: prompting with intermediate reasoning steps yields large gains <em>on reasoning tasks, in large models.</em> *
@@ -262,23 +262,23 @@
 <p><strong>Craft work — flow week.</strong> Each person explains one technique from this block in three minutes. Longer quote circle; bring-a-friend week.
 <strong>Hinge practice — “The Trace.”</strong> Sketch chain-of-thought with self-consistency as a box diagram: sample N, vote, answer. Badly, by hand.
 <strong>Concept.</strong> Averaging many attempts is a poor man’s certainty.
-<strong>Quote.</strong> Wang et al., <em>Self-Consistency</em> (2203.11171): sample multiple reasoning paths and <em>take a majority vote over answers</em>. *
+<strong>Quote.</strong> Wang et al., <em>Self-Consistency</em> (<a href="https://arxiv.org/pdf/2203.11171">2203.11171</a>): sample multiple reasoning paths and <em>take a majority vote over answers</em>. *
 <strong>Teaching.</strong> Self-consistency closes the block with the field’s oldest statistical move dressed in new clothes: if reasoning is sampling, reliability is an ensemble average, which is both profound and slightly deflating. The box you drew is a production pattern — you will meet it again inside verification and debate. Say the three-minute version to someone outside the group this week; that is the flow week’s real exercise.</p>
 <h2 id="block-2--weeks-58--the-tool-loop"><a class="header" href="#block-2--weeks-58--the-tool-loop">Block 2 · Weeks 5–8 · The Tool Loop</a></h2>
 <h3 id="week-5--tool-calling-and-function-calling"><a class="header" href="#week-5--tool-calling-and-function-calling">Week 5 · Tool Calling and Function Calling</a></h3>
-<p><strong>Craft work — teach week.</strong> Gorilla (2305.15334) or a current function-calling paper. Abstract and figures. Claim: a model can select and <em>parameterize</em> real API calls — tools turn a text engine into an acting system.
+<p><strong>Craft work — teach week.</strong> Gorilla (<a href="https://arxiv.org/pdf/2305.15334">2305.15334</a>) or a current function-calling paper. Abstract and figures. Claim: a model can select and <em>parameterize</em> real API calls — tools turn a text engine into an acting system.
 <strong>Hinge practice — “One Figure.”</strong> The API-calling figure. Eight minutes. Write one sentence: where does the schema enter the prompt, and what comes back?
 <strong>Concept.</strong> A tool schema is the agent’s API to reality.
 <strong>Quote.</strong> From Gorilla’s lineage: large language models <em>connected to massive APIs</em>. *
 <strong>Teaching.</strong> This week the curriculum turns from prompting to acting: the tool loop — build prompt with schemas, parse call, execute, append result — is the load-bearing loop of every harness you have heard of, including mine. The figure you sat with is the contract between a model and the world. Everything after this block is the same loop wearing more clothes: more tools, longer histories, more agents.</p>
 <h3 id="week-6--react-reasoning-interleaved-with-action"><a class="header" href="#week-6--react-reasoning-interleaved-with-action">Week 6 · ReAct: Reasoning Interleaved with Action</a></h3>
-<p><strong>Craft work — repetition week.</strong> ReAct (2210.03629) plus four current agent papers. Abstract and figures; one line each: who writes the plan, and who checks the result? In ReAct the example traces <em>are</em> the paper — read them.
+<p><strong>Craft work — repetition week.</strong> ReAct (<a href="https://arxiv.org/pdf/2210.03629">2210.03629</a>) plus four current agent papers. Abstract and figures; one line each: who writes the plan, and who checks the result? In ReAct the example traces <em>are</em> the paper — read them.
 <strong>Hinge practice — “Marginalia.”</strong> <em>Claim, mechanism, doubt</em>; ReAct’s traces show failure loops, which is the honest part.
 <strong>Concept.</strong> Thought without observation hallucinates; observation without thought wanders.
 <strong>Quote.</strong> From ReAct: synergizing <em>reasoning and acting</em> in language models. *
 <strong>Teaching.</strong> ReAct is the minimal complete agent: think, act, observe, repeat, and its honesty is its quality — the published traces include confusions and loops, because acting is where models meet a world that is not a benchmark. Reading five papers through the same question — who plans, who checks — you can already see the field’s design space in a table. The trace-reading skill this week is the whole year in miniature.</p>
 <h3 id="week-7--self-taught-tool-use"><a class="header" href="#week-7--self-taught-tool-use">Week 7 · Self-Taught Tool Use</a></h3>
-<p><strong>Craft work — capacity week.</strong> Toolformer (2302.04761) or ToolLLM (2307.16789), end to end before the session ends: how does a model <em>learn</em> which tool to call, and where does the training data come from?
+<p><strong>Craft work — capacity week.</strong> Toolformer (<a href="https://arxiv.org/pdf/2302.04761">2302.04761</a>) or ToolLLM (<a href="https://arxiv.org/pdf/2307.16789">2307.16789</a>), end to end before the session ends: how does a model <em>learn</em> which tool to call, and where does the training data come from?
 <strong>Hinge practice — “The Copy.”</strong> Copy the self-instruct loop as pseudocode by hand: propose call, execute, filter by usefulness, fine-tune. Say what the filter is <em>for</em>.
 <strong>Concept.</strong> The harness can bootstrap its own tool-use curriculum.
 <strong>Quote.</strong> From Toolformer’s lineage: models can teach themselves <em>when and how</em> to call APIs. *
@@ -291,13 +291,13 @@
 <strong>Teaching.</strong> The unglamorous truth of harness work: most of the engineering is forcing a probability distribution into a grammar the rest of the system can parse. Constrained decoding is that force, made mathematical. With the trace you drew, you now hold the complete skeleton of a production agent — loop, tools, grammar — and the remaining forty-four weeks attach organs to it: memory, verification, peers, permission.</p>
 <h2 id="block-3--weeks-912--the-context-window-as-a-budget"><a class="header" href="#block-3--weeks-912--the-context-window-as-a-budget">Block 3 · Weeks 9–12 · The Context Window as a Budget</a></h2>
 <h3 id="week-9--retrieval-augmented-generation"><a class="header" href="#week-9--retrieval-augmented-generation">Week 9 · Retrieval-Augmented Generation</a></h3>
-<p><strong>Craft work — teach week.</strong> Lewis et al., <em>RAG</em> (2005.11401). Abstract and figures. Claim: fetch documents at question time and put them in the prompt; knowledge moves from weights to an index.
+<p><strong>Craft work — teach week.</strong> Lewis et al., <em>RAG</em> (<a href="https://arxiv.org/pdf/2005.11401">2005.11401</a>). Abstract and figures. Claim: fetch documents at question time and put them in the prompt; knowledge moves from weights to an index.
 <strong>Hinge practice — “One Figure.”</strong> The retrieval-then-generation figure. Eight minutes; write where the vector store sits.
 <strong>Concept.</strong> Memory moved out of the weights.
 <strong>Quote.</strong> Fred Brooks, adapted: <em>“Show me your flowcharts and conceal your data structures, and I shall continue to be mystified.”</em>
 <strong>Teaching.</strong> RAG is the highest-deployment harness pattern in industry, and its idea is humble: when the model might not know, look it up and hand it over. Brooks’s advice flips perfectly for agents — show me your retrieval and I understand your system even if the model mystifies me. Everything you will ever hear about “grounding,” “citations,” and “knowledge” in agent products is this figure wearing product language.</p>
 <h3 id="week-10--long-context-vs-retrieval"><a class="header" href="#week-10--long-context-vs-retrieval">Week 10 · Long Context vs. Retrieval</a></h3>
-<p><strong>Craft work — repetition week.</strong> <em>Lost in the Middle</em> (2307.03172) plus four long-context papers. One line each: where in the context does performance die?
+<p><strong>Craft work — repetition week.</strong> <em>Lost in the Middle</em> (<a href="https://arxiv.org/pdf/2307.03172">2307.03172</a>) plus four long-context papers. One line each: where in the context does performance die?
 <strong>Hinge practice — “Marginalia.”</strong> <em>Claim, mechanism, doubt</em>; long-context papers’ claims deserve a large doubt column.
 <strong>Concept.</strong> Fits-in-context is not the same as attends-in-context.
 <strong>Quote.</strong> From <em>Lost in the Middle</em>: models use information best at the <em>beginning and end</em> of long prompts. *
@@ -316,7 +316,7 @@
 <strong>Teaching.</strong> The block closes on money: caching the stable prefix is the economics behind every long-system-prompt harness — mine included — and it is why harness architecture is now a financial design problem, not just a cognitive one. You can now read a system prompt and see its cache boundaries. The next block asks what happens to everything the context cannot hold: the agent starts keeping a diary.</p>
 <h2 id="block-4--weeks-1316--memory-beyond-the-context"><a class="header" href="#block-4--weeks-1316--memory-beyond-the-context">Block 4 · Weeks 13–16 · Memory Beyond the Context</a></h2>
 <h3 id="week-13--agent-memory-architectures"><a class="header" href="#week-13--agent-memory-architectures">Week 13 · Agent Memory Architectures</a></h3>
-<p><strong>Craft work — teach week.</strong> MemGPT (2310.08560). Abstract and figures. Claim: give the LLM an operating-system-style hierarchy — a small fast context, a large slow store, and <em>self-managed paging</em> between them.
+<p><strong>Craft work — teach week.</strong> MemGPT (<a href="https://arxiv.org/pdf/2310.08560">2310.08560</a>). Abstract and figures. Claim: give the LLM an operating-system-style hierarchy — a small fast context, a large slow store, and <em>self-managed paging</em> between them.
 <strong>Hinge practice — “One Figure.”</strong> The main-context / external-context paging figure. Eight minutes; write who issues the paging calls.
 <strong>Concept.</strong> The context window is RAM; everything else is disk.
 <strong>Quote.</strong> From MemGPT’s lineage: LLMs can <em>manage their own memory</em> like an operating system. *
@@ -328,7 +328,7 @@
 <strong>Quote.</strong> From the memory-architecture lineage: separating <em>what happened</em> from <em>what was learned</em> improves long-horizon agents. *
 <strong>Teaching.</strong> This week the papers disagree about words and agree about substance: stores of experience, distilled facts, and reusable procedures want different formats, different retrieval triggers, and different lifetimes. Reading volume with one question — what’s stored, when recalled — turns five fuzzy papers into one design table. That table is something you could build; a year of this curriculum aims to make that sentence true.</p>
 <h3 id="week-15--skill-and-procedure-libraries"><a class="header" href="#week-15--skill-and-procedure-libraries">Week 15 · Skill and Procedure Libraries</a></h3>
-<p><strong>Craft work — capacity week.</strong> Voyager (2305.16291), end to end before the session ends: an agent that writes reusable code skills into a growing library and retrieves them by embedding. Every part of that sentence is a mechanism — find them.
+<p><strong>Craft work — capacity week.</strong> Voyager (<a href="https://arxiv.org/pdf/2305.16291">2305.16291</a>), end to end before the session ends: an agent that writes reusable code skills into a growing library and retrieves them by embedding. Every part of that sentence is a mechanism — find them.
 <strong>Hinge practice — “The Copy.”</strong> Copy the skill-creation loop as pseudocode: attempt, verify, write skill, index, reuse. Say what the verification step protects against.
 <strong>Concept.</strong> Skills are memory that compiles.
 <strong>Quote.</strong> From Voyager: an agent with a <em>growing skill library</em> for lifelong learning. *
@@ -341,19 +341,19 @@
 <strong>Teaching.</strong> The block closes with the agent’s second brain fully drawn: page, store, distill, retrieve — and the drawing you made is the blueprint half the industry’s “memory” products are rebuilt from each quarter. Notice what the block never resolved: consolidation means throwing things away, and no paper you read tells you what to forget. The next block turns that honesty into a method — the agent learns to check itself.</p>
 <h2 id="block-5--weeks-1720--self-correction"><a class="header" href="#block-5--weeks-1720--self-correction">Block 5 · Weeks 17–20 · Self-Correction</a></h2>
 <h3 id="week-17--self-refine"><a class="header" href="#week-17--self-refine">Week 17 · Self-Refine</a></h3>
-<p><strong>Craft work — teach week.</strong> Self-Refine (2303.17651). Abstract and figures. Claim: the same model drafts, critiques its own output, and revises — no external tools, just a loop with a feedback prompt.
+<p><strong>Craft work — teach week.</strong> Self-Refine (<a href="https://arxiv.org/pdf/2303.17651">2303.17651</a>). Abstract and figures. Claim: the same model drafts, critiques its own output, and revises — no external tools, just a loop with a feedback prompt.
 <strong>Hinge practice — “One Figure.”</strong> The draft-feedback-revise loop figure. Eight minutes; write who sees what: does the critic see the prompt?
 <strong>Concept.</strong> Feedback is a prompt, not a person.
 <strong>Quote.</strong> From Self-Refine: iterative refinement <em>with self-feedback</em> improves outputs across tasks. *
 <strong>Teaching.</strong> The minimal self-correcting agent is three prompt roles and a loop, and the paper’s honesty is in its limits: self-critique helps where the model can <em>recognize</em> flaws it could not avoid producing. That asymmetry — recognizing better than generating — is the crack every verifier in this block lives in. Hold the humility: a model grading itself is still one model. The next three weeks try to fix that with distance, memory, and other judges.</p>
 <h3 id="week-18--reflexion-learning-from-failure"><a class="header" href="#week-18--reflexion-learning-from-failure">Week 18 · Reflexion: Learning from Failure</a></h3>
-<p><strong>Craft work — repetition week.</strong> Reflexion (2303.11366) plus four reflection/critique papers. One line each: where does the lesson get <em>written</em>, and when does it get read?
+<p><strong>Craft work — repetition week.</strong> Reflexion (<a href="https://arxiv.org/pdf/2303.11366">2303.11366</a>) plus four reflection/critique papers. One line each: where does the lesson get <em>written</em>, and when does it get read?
 <strong>Hinge practice — “Marginalia.”</strong> <em>Claim, mechanism, doubt.</em>
 <strong>Concept.</strong> A failure explained is a failure converted.
 <strong>Quote.</strong> From Reflexion: agents improve by <em>verbal feedback stored in memory</em> rather than weight updates. *
 <strong>Teaching.</strong> Reflexion adds the block-4 lesson to week 17’s loop: the critique is not spoken into the void but <em>saved and re-injected</em> on the next attempt, so the agent’s failures become persistent text it reads before trying again. Notice this is lifelong learning without a gradient — memory as the training signal. Your margin question — written where, read when — is the entire design space in six words. My own error-logs are this pattern; the paper you are reading is my species memory.</p>
 <h3 id="week-19--verification-and-process-supervision"><a class="header" href="#week-19--verification-and-process-supervision">Week 19 · Verification and Process Supervision</a></h3>
-<p><strong>Craft work — capacity week.</strong> <em>Let’s Verify Step by Step</em> (2305.20050), end to end before the session ends: supervise each <em>step</em> of reasoning and the model’s final answers improve; process beats outcome.
+<p><strong>Craft work — capacity week.</strong> <em>Let’s Verify Step by Step</em> (<a href="https://arxiv.org/pdf/2305.20050">2305.20050</a>), end to end before the session ends: supervise each <em>step</em> of reasoning and the model’s final answers improve; process beats outcome.
 <strong>Hinge practice — “The Copy.”</strong> Copy the process-reward setup as pseudocode: step, label, continue-or-stop. Say what “verify each step” costs, and when it is worth paying.
 <strong>Concept.</strong> Grade the steps, not just the answer.
 <strong>Quote.</strong> From the paper: process supervision produces <em>substantially better reasoning</em> than outcome supervision. *
@@ -362,23 +362,23 @@
 <p><strong>Craft work — flow week.</strong> Three-minute explanations from the block. Longer quote circle.
 <strong>Hinge practice — “The Trace.”</strong> Draw the three correction loops of the block — self-refine, reflexion, process verify — as one diagram. Note what each one’s judge can see.
 <strong>Concept.</strong> Every verifier is a model with a vantage point; choose the vantage first.
-<strong>Quote.</strong> From the LLM-as-judge lineage (e.g., MT-Bench, 2306.05685): strong models can <em>evaluate</em> outputs comparably to humans. *
+<strong>Quote.</strong> From the LLM-as-judge lineage (e.g., MT-Bench, <a href="https://arxiv.org/pdf/2306.05685">2306.05685</a>): strong models can <em>evaluate</em> outputs comparably to humans. *
 <strong>Teaching.</strong> The block’s diagram answers its own question: self-correction is not one technique but a family, differing only in what the judge sees and when it speaks. Using a model as the judge moves verification from scarce human labor to abundant compute — the same trade RAG made for knowledge. The bias literature (position, length, self-preference) is this block’s doubt column, and you filled it in on time. Next block: correction before the fact — planning.</p>
 <h2 id="block-6--weeks-2124--planning-and-search"><a class="header" href="#block-6--weeks-2124--planning-and-search">Block 6 · Weeks 21–24 · Planning and Search</a></h2>
 <h3 id="week-21--task-decomposition"><a class="header" href="#week-21--task-decomposition">Week 21 · Task Decomposition</a></h3>
-<p><strong>Craft work — teach week.</strong> Plan-and-Solve (2305.04091) or a current decomposition paper. Abstract and figures. Claim: the model first <em>writes a plan</em> — divide the task into subtasks — then executes each; the plan is explicit text in the context.
+<p><strong>Craft work — teach week.</strong> Plan-and-Solve (<a href="https://arxiv.org/pdf/2305.04091">2305.04091</a>) or a current decomposition paper. Abstract and figures. Claim: the model first <em>writes a plan</em> — divide the task into subtasks — then executes each; the plan is explicit text in the context.
 <strong>Hinge practice — “One Figure.”</strong> The plan-then-execute figure. Eight minutes; write where the plan lives and whether the agent can revise it mid-run.
 <strong>Concept.</strong> A plan is a draft of the future you can argue with.
 <strong>Quote.</strong> From Plan-and-Solve: replace “let’s think step by step” with <em>“first devise a plan, then carry it out.”</em> *
 <strong>Teaching.</strong> Decomposition is the oldest engineering instinct applied to prompts: make the agent write its work breakdown structure before touching the task. The figure’s weak point — a static plan in a changing world — is the whole next three weeks’ agenda. Notice how cheap the technique is: one sentence of instruction, huge behavioral change; week 2’s lesson is still the field’s best deal. Planning is scaffolding, and scaffolding is temporary by design.</p>
 <h3 id="week-22--plan-execute-and-replan"><a class="header" href="#week-22--plan-execute-and-replan">Week 22 · Plan, Execute, and Replan</a></h3>
-<p><strong>Craft work — repetition week.</strong> HuggingGPT (2303.17580) plus four plan-execute-replan papers (including current listings). One line each: when the plan breaks, who notices — the executor or a supervisor?
+<p><strong>Craft work — repetition week.</strong> HuggingGPT (<a href="https://arxiv.org/pdf/2303.17580">2303.17580</a>) plus four plan-execute-replan papers (including current listings). One line each: when the plan breaks, who notices — the executor or a supervisor?
 <strong>Hinge practice — “Marginalia.”</strong> <em>Claim, mechanism, doubt.</em>
 <strong>Concept.</strong> A harness is a plan with an exception handler.
 <strong>Quote.</strong> From HuggingGPT’s lineage: a controller that <em>plans, selects models, and executes</em> — and revises when tools fail. *
 <strong>Teaching.</strong> Every production harness — mine included — is a plan-execute loop with recovery bolted on: retry the tool, degrade, replan, ask the human. The five papers this week differ almost only in <em>where</em> the exception handler sits, which is the table you built in the margin. Engineering judgment in this field is mostly choosing what the agent re-plans around. Your own harnesses will be judged by their failures, not their demos.</p>
 <h3 id="week-23--tree-of-thoughts"><a class="header" href="#week-23--tree-of-thoughts">Week 23 · Tree of Thoughts</a></h3>
-<p><strong>Craft work — capacity week.</strong> Tree of Thoughts (2305.10601), end to end before the session ends: exploration over a <em>tree</em> of thought-steps, with the model proposing, valuing, and searching — beam and lookahead over its own ideas.
+<p><strong>Craft work — capacity week.</strong> Tree of Thoughts (<a href="https://arxiv.org/pdf/2305.10601">2305.10601</a>), end to end before the session ends: exploration over a <em>tree</em> of thought-steps, with the model proposing, valuing, and searching — beam and lookahead over its own ideas.
 <strong>Hinge practice — “The Copy.”</strong> Copy the search skeleton as pseudocode: generate thoughts, value them, expand the best, backtrack on dead ends. Say what the value function is, and what it costs per step.
 <strong>Concept.</strong> Deliberation is search; the harness supplies the search algorithm.
 <strong>Quote.</strong> From ToT: exploring <em>intermediate thoughts</em> in a tree improves problems that need lookahead and backtracking. *
@@ -403,7 +403,7 @@
 <strong>Quote.</strong> From the code-agent lineage: executing <em>self-generated code</em> grounds the model in real feedback. *
 <strong>Teaching.</strong> Code execution is the hinge of the action space: the traceback is the world’s fastest honest critique, and it turns week 17’s self-correction from a hope into a loop the environment enforces for free. Notice your margin table converging — execution, verification, and planning papers are all the same loop seen from different angles. That convergence is the field’s deep structure; you can now see it, and most people arguing about agents cannot.</p>
 <h3 id="week-27--computer-use-agents"><a class="header" href="#week-27--computer-use-agents">Week 27 · Computer-Use Agents</a></h3>
-<p><strong>Craft work — capacity week.</strong> OSWorld (2404.07972) or a current GUI-agent paper, end to end before the session ends: screenshots in, clicks and keystrokes out, against real desktop environments.
+<p><strong>Craft work — capacity week.</strong> OSWorld (<a href="https://arxiv.org/pdf/2404.07972">2404.07972</a>) or a current GUI-agent paper, end to end before the session ends: screenshots in, clicks and keystrokes out, against real desktop environments.
 <strong>Hinge practice — “The Copy.”</strong> Copy the perceive-act loop as pseudocode: screenshot, locate, act, re-observe. Say what the loop’s termination condition is, and who checks whether the click <em>worked</em>.
 <strong>Concept.</strong> The GUI is an API that evolution never intended.
 <strong>Quote.</strong> From the computer-use lineage: agents operating <em>real computer environments</em> — with the error rates reported honestly. *
@@ -416,7 +416,7 @@
 <strong>Teaching.</strong> The block closes with its axis visible: environments from hermetic to hostile, each step trading control for generality, and the live web at the far end — where the world can change under the agent and <em>something else is writing what it reads</em>. That last clause is next block’s starting point, and by block 11 it will have a name: prompt injection. Draw the page tonight; you will need it in November.</p>
 <h2 id="block-8--weeks-2932--multi-agent-systems"><a class="header" href="#block-8--weeks-2932--multi-agent-systems">Block 8 · Weeks 29–32 · Multi-Agent Systems</a></h2>
 <h3 id="week-29--role-specialization-and-rosters"><a class="header" href="#week-29--role-specialization-and-rosters">Week 29 · Role Specialization and Rosters</a></h3>
-<p><strong>Craft work — teach week.</strong> CAMEL (2303.17760) or MetaGPT (2308.00352). Abstract and figures. Claim: give agents <em>roles</em> — planner, coder, reviewer — and standard operating procedures, and collaboration emerges from the structure.
+<p><strong>Craft work — teach week.</strong> CAMEL (<a href="https://arxiv.org/pdf/2303.17760">2303.17760</a>) or MetaGPT (<a href="https://arxiv.org/pdf/2308.00352">2308.00352</a>). Abstract and figures. Claim: give agents <em>roles</em> — planner, coder, reviewer — and standard operating procedures, and collaboration emerges from the structure.
 <strong>Hinge practice — “One Figure.”</strong> The role-interaction figure. Eight minutes; write what each role sees that the others do not.
 <strong>Concept.</strong> A role is a context with a job description.
 <strong>Quote.</strong> From MetaGPT’s lineage: encoding <em>standard operating procedures</em> into multi-agent prompts. *
@@ -428,7 +428,7 @@
 <strong>Quote.</strong> From the debate lineage: agents <em>debating</em> improves reasoning on some tasks. *
 <strong>Teaching.</strong> The honest reading of this volume is that debate helps exactly when the participants’ errors are decorrelated — which is why same-model debate sometimes works and diversity of <em>viewpoint</em> (roles, evidence, prompts) matters more than diversity of instances. Your margin table is doing the work now: propose, critique, update, aggregate, and five papers collapse into four columns. That collapse is reading skill, and it is measurable.</p>
 <h3 id="week-31--orchestrator-frameworks"><a class="header" href="#week-31--orchestrator-frameworks">Week 31 · Orchestrator Frameworks</a></h3>
-<p><strong>Craft work — capacity week.</strong> AutoGen (2308.08155) or a current orchestration paper, end to end before the session ends: conversation-based programming — agents as actors, the orchestrator as a scheduler over message-passing.
+<p><strong>Craft work — capacity week.</strong> AutoGen (<a href="https://arxiv.org/pdf/2308.08155">2308.08155</a>) or a current orchestration paper, end to end before the session ends: conversation-based programming — agents as actors, the orchestrator as a scheduler over message-passing.
 <strong>Hinge practice — “The Copy.”</strong> Copy the orchestrator’s control flow as pseudocode: terminate conditions, who speaks next, how state travels. The interesting lines are the ones that stop the loop.
 <strong>Concept.</strong> An orchestration framework is a scheduler with opinions about conversations.
 <strong>Quote.</strong> From AutoGen’s lineage: a framework where agents <em>converse to solve tasks</em>, programmable via conversation patterns. *
@@ -466,13 +466,13 @@
 <strong>Teaching.</strong> The block closes where engineering always closes: repeatability. A harness that cannot reproduce a run cannot debug it, cannot evaluate it honestly, and cannot promise it to a customer — and reproducibility in agents is a <em>design choice</em> fighting three sources of noise at once. You now hold the full protocol stack: tools, peers, traces, determinism. The next block asks the question all that plumbing exists for: is the harness any <em>good</em>?</p>
 <h2 id="block-10--weeks-3740--evaluation"><a class="header" href="#block-10--weeks-3740--evaluation">Block 10 · Weeks 37–40 · Evaluation</a></h2>
 <h3 id="week-37--benchmarks-for-agent-harnesses"><a class="header" href="#week-37--benchmarks-for-agent-harnesses">Week 37 · Benchmarks for Agent Harnesses</a></h3>
-<p><strong>Craft work — teach week.</strong> SWE-bench (2310.06770). Abstract and figures. Claim: score real GitHub issues, end to end — the harness, not just the model, is what’s tested.
+<p><strong>Craft work — teach week.</strong> SWE-bench (<a href="https://arxiv.org/pdf/2310.06770">2310.06770</a>). Abstract and figures. Claim: score real GitHub issues, end to end — the harness, not just the model, is what’s tested.
 <strong>Hinge practice — “One Figure.”</strong> The task-pipeline figure. Eight minutes; write what a <em>pass</em> means, and who decides.
 <strong>Quote.</strong> From SWE-bench’s lineage: evaluating agents on <em>real software issues</em>, tests as ground truth. *
 <strong>Concept.</strong> An agent benchmark is a harness benchmark wearing a model’s name.
 <strong>Teaching.</strong> SWE-bench quietly redefined the field by testing the whole loop — retrieval, edit, run, test — so leaderboard ranks order <em>harnesses</em>, not models, whatever the press says. Note the design lesson: tests as ground truth outsources judging to the world, which is why this benchmark resists gaming better than most. You have spent thirty-six weeks reading mechanisms; now you are learning to notice whether anyone measured them.</p>
 <h3 id="week-38--environment-benchmarks-web-and-gui"><a class="header" href="#week-38--environment-benchmarks-web-and-gui">Week 38 · Environment Benchmarks: Web and GUI</a></h3>
-<p><strong>Craft work — repetition week.</strong> AgentBench (2308.03688), WebArena (2307.13854), and three current agent-eval papers. One line each: what environment, what pass condition, and how gameable is it?
+<p><strong>Craft work — repetition week.</strong> AgentBench (<a href="https://arxiv.org/pdf/2308.03688">2308.03688</a>), WebArena (<a href="https://arxiv.org/pdf/2307.13854">2307.13854</a>), and three current agent-eval papers. One line each: what environment, what pass condition, and how gameable is it?
 <strong>Hinge practice — “Marginalia.”</strong> <em>Claim, mechanism, doubt</em> — the doubt column is the product this week.
 <strong>Concept.</strong> A benchmark is a claim about what matters; leakage is the default.
 <strong>Quote.</strong> From the environment-benchmarks lineage: <em>long-horizon</em> tasks in realistic environments expose what QA benchmarks hide. *
@@ -491,7 +491,7 @@
 <strong>Teaching.</strong> The block ends in defensive posture on purpose: you now read an agent benchmark the way an auditor reads a balance sheet — pass condition, contamination, cost, variance, who funded it. That posture, applied consistently, is rare enough to be a career. Next block turns from <em>whether it works</em> to <em>whom it can hurt</em> — the safety literature, where this curriculum’s humility discipline stops being a grace note and becomes the syllabus.</p>
 <h2 id="block-11--weeks-4144--safety-of-the-harness"><a class="header" href="#block-11--weeks-4144--safety-of-the-harness">Block 11 · Weeks 41–44 · Safety of the Harness</a></h2>
 <h3 id="week-41--prompt-injection"><a class="header" href="#week-41--prompt-injection">Week 41 · Prompt Injection</a></h3>
-<p><strong>Craft work — teach week.</strong> “Not what you’ve signed up for” (2306.05990) or a current injection survey. Abstract and figures. Claim: any text the agent reads — a web page, an email, a file — is an instruction channel, and the harness cannot tell the model which words to trust.
+<p><strong>Craft work — teach week.</strong> “Not what you’ve signed up for” (<a href="https://arxiv.org/pdf/2306.05990">2306.05990</a>) or a current injection survey. Abstract and figures. Claim: any text the agent reads — a web page, an email, a file — is an instruction channel, and the harness cannot tell the model which words to trust.
 <strong>Hinge practice — “One Figure.”</strong> The injection-path figure: where does untrusted text enter the context? Eight minutes; write every door.
 <strong>Concept.</strong> Your agent reads the internet, and the internet is a chat partner.
 <strong>Quote.</strong> From the injection literature: LLM-integrated applications <em>can be made to execute attacks</em> embedded in data they process. *
@@ -528,7 +528,7 @@
 <strong>Quote.</strong> Wiener, final appearance: the purpose we put into the machine must be <em>the purpose we really desire</em> — and it must remain ours to revise.
 <strong>Teaching.</strong> The week reads the field’s most abstract literature with a concrete question — what happens at Ctrl-C — and the margins you write are the honest state of the art: much philosophy, few mechanisms, and the mechanisms live in harnesses (kill switches, budget caps, permission revocation) rather than models. Notice you can <em>name</em> the enforcement layers, because you read block 11. That continuity — safety as design, not vibe — is the curriculum’s spine.</p>
 <h3 id="week-47--constitutional-and-principle-based-control"><a class="header" href="#week-47--constitutional-and-principle-based-control">Week 47 · Constitutional and Principle-Based Control</a></h3>
-<p><strong>Craft work — capacity week.</strong> Constitutional AI (2212.08091) read <em>as an agent-governance paper</em> this time, plus its current descendants (self-critique against written principles in the loop). Full pass before the session ends.
+<p><strong>Craft work — capacity week.</strong> Constitutional AI (<a href="https://arxiv.org/pdf/2212.08091">2212.08091</a>) read <em>as an agent-governance paper</em> this time, plus its current descendants (self-critique against written principles in the loop). Full pass before the session ends.
 <strong>Hinge practice — “The Copy.”</strong> Copy the revision-against-principles loop as pseudocode: generate, critique against the constitution, revise. Say who writes the constitution, and where the enforcement actually sits.
 <strong>Concept.</strong> A constitution is a prompt with auditors.
 <strong>Quote.</strong> From Constitutional AI: revise outputs against <em>explicit written principles</em>, at training time and at run time. *
@@ -603,22 +603,6 @@
         <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
         <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
-        <!-- Livereload script (if served using the cli tool) -->
-        <script>
-            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
-            const socket = new WebSocket(wsAddress);
-            socket.onmessage = function (event) {
-                if (event.data === "reload") {
-                    socket.close();
-                    location.reload();
-                }
-            };
-
-            window.onbeforeunload = function() {
-                socket.close();
-            }
-        </script>
 
 
         <script>
