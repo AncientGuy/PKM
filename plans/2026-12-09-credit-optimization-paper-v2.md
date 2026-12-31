@@ -706,7 +706,7 @@ likely wrong; the direction of each claim is what the design depends on.*
 - Janata, P., Tomic, S. T., & Haberman, J. M. (2012). Sensorimotor coupling in music and the psychology of the groove. *JEP: General* 141(1), 54–75. **[verify]**
 - Large, E. W., & Snyder, J. S. (2009). Pulse and meter as neural resonance. *Annals NY Acad Sci* 1169, 46–57. **[verify]**
 - Moelants, D. (2002). Preferred tempo reconsidered. *ICMPC 7*. **[verify]**
-- Mouret, J.-B., & Clune, J. (2015). Illuminating search spaces by mapping elites. *arXiv:1504.04909*. **[verify]**
+- Mouret, J.-B., & Clune, J. (2015). Illuminating search spaces by mapping elites. *arXiv:[1504.04909](https://arxiv.org/pdf/1504.04909)*. **[verify]**
 - Salimpoor, V. N., et al. (2011). Anatomically distinct dopamine release during anticipation and experience of peak emotion to music. *Nature Neuroscience* 14(2), 257–262. **[verify]**
 - Southern, E. (1971). *The Music of Black Americans.* W. W. Norton. **[verify]**
 - Thompson, W. R. (1933). On the likelihood that one unknown probability exceeds another. *Biometrika* 25, 285–294.

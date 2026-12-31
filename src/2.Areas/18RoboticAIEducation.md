@@ -495,12 +495,12 @@ The governance model must be as distributed, collaborative, and adaptive as the 
 76. The Ethical Implications of Using Robots in the Workplace, accessed June 19, 2025, https://www.hospital-robots.com/post/the-ethical-implications-of-using-robots-in-the-workplace
 77. Leonard Dung, Understanding Artificial Agency - PhilArchive, accessed June 19, 2025, https://philarchive.org/rec/DUNUAA
 78. What is Explainable AI (XAI)? - IBM, accessed June 19, 2025, https://www.ibm.com/think/topics/explainable-ai
-79. [2412.17114] Decentralized Governance of Autonomous AI Agents - arXiv, accessed June 19, 2025, https://arxiv.org/abs/2412.17114
+79. [[2412.17114](https://arxiv.org/pdf/2412.17114)] Decentralized Governance of Autonomous AI Agents - arXiv, accessed June 19, 2025, https://arxiv.org/pdf/2412.17114
 80. Framework for Anticipatory Governance of Emerging Technologies - OECD, accessed June 19, 2025, https://www.oecd.org/en/publications/framework-for-anticipatory-governance-of-emerging-technologies_0248ead5-en.html
 81. AI Emergent Risks Testing: Identifying Unexpected Behaviors Before Deployment - VerityAI, accessed June 19, 2025, https://verityai.co/blog/ai-emergent-risks-testing
 82. Model Risk Management in the Age of AI: A Comprehensive Guide | Article by AryaXAI, accessed June 19, 2025, https://www.aryaxai.com/article/model-risk-management-in-the-age-of-ai-a-comprehensive-guide
 83. Decentralized Autonomous Organizations for Ethical Sourcing ..., accessed June 19, 2025, https://prism.sustainability-directory.com/scenario/decentralized-autonomous-organizations-for-ethical-sourcing-governance/
-84. Decentralized Governance of AI Agents - arXiv, accessed June 19, 2025, https://arxiv.org/html/2412.17114v3
+84. Decentralized Governance of AI Agents - arXiv, accessed June 19, 2025, https://arxiv.org/pdf/2412.17114
 85. Blockchain-Based Evidence and Legal Validity: Reformulating Norms for Decentralized Justice Systems, accessed June 19, 2025, https://www.journal.ypidathu.or.id/index.php/rjl/article/download/2215/1512/25714
 86. Decentralized justice: state of the art, recurring criticisms and next-generation research topics - Frontiers, accessed June 19, 2025, https://www.frontiersin.org/journals/blockchain/articles/10.3389/fbloc.2023.1204090/full
 87. (PDF) Decentralized Justice: State of the Art, Recurring Criticisms and Next Generation Research Topics - ResearchGate, accessed June 19, 2025, https://www.researchgate.net/publication/370209617_Decentralized_Justice_State_of_the_Art_Recurring_Criticisms_and_Next_Generation_Research_Topics

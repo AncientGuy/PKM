@@ -521,7 +521,7 @@ Chosen from the 100 in `meloncave.github.io/lyrics/style_prompts.md` so that eac
 - Lehman, J., & Stanley, K. O. (2011). Abandoning objectives: evolution through the search for novelty alone. *Evolutionary Computation*, 19(2), 189–223. **[verify]**
 - Li, L., Chu, W., Langford, J., & Schapire, R. E. (2010). A contextual-bandit approach to personalized news article recommendation. *WWW*. **[verify]**
 - Moelants, D. (2002). Preferred tempo reconsidered. *Proceedings of ICMPC 7*. **[verify]**
-- Mouret, J.-B., & Clune, J. (2015). Illuminating search spaces by mapping elites. *arXiv:1504.04909*. **[verify]**
+- Mouret, J.-B., & Clune, J. (2015). Illuminating search spaces by mapping elites. *arXiv:[1504.04909](https://arxiv.org/pdf/1504.04909)*. **[verify]**
 - Salimpoor, V. N., Benovoy, M., Larcher, K., Dagher, A., & Zatorre, R. J. (2011). Anatomically distinct dopamine release during anticipation and experience of peak emotion to music. *Nature Neuroscience*, 14(2), 257–262. **[verify]**
 - Southern, E. (1971). *The Music of Black Americans: A History.* W. W. Norton. **[verify]**
 - Thompson, W. R. (1933). On the likelihood that one unknown probability exceeds another. *Biometrika*, 25, 285–294.

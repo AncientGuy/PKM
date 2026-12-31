@@ -101,7 +101,7 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 **Teaching.** Before agents had tools, they had examples: the few-shot prompt was the first harness, and its design — which examples, in what order, in what format — is still the highest-leverage knob in the field. Notice that choosing exemplars is curation, and curation is where a builder's judgment enters a system that is otherwise bought by the token. The *yes/no* line you wrote is a promise to your future self. Volume this week is the gratitude practice: ten papers, one of which you will keep.
 
 ### Week 3 · Chain-of-Thought Prompting
-**Craft work — capacity week.** Wei et al., *Chain-of-Thought Prompting* (2201.11903), read end to end before the session ends — the examples *are* the method, so read the example boxes hardest. Confusion breaks the set, not time.
+**Craft work — capacity week.** Wei et al., *Chain-of-Thought Prompting* ([2201.11903](https://arxiv.org/pdf/2201.11903)), read end to end before the session ends — the examples *are* the method, so read the example boxes hardest. Confusion breaks the set, not time.
 **Hinge practice — "The Copy."** Copy the prompt template by hand, including the "let's think step by step" trigger. Say what each part does.
 **Concept.** Show the work, and the model learns to show the work.
 **Quote.** From the paper: prompting with intermediate reasoning steps yields large gains *on reasoning tasks, in large models.* *
@@ -111,27 +111,27 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 **Craft work — flow week.** Each person explains one technique from this block in three minutes. Longer quote circle; bring-a-friend week.
 **Hinge practice — "The Trace."** Sketch chain-of-thought with self-consistency as a box diagram: sample N, vote, answer. Badly, by hand.
 **Concept.** Averaging many attempts is a poor man's certainty.
-**Quote.** Wang et al., *Self-Consistency* (2203.11171): sample multiple reasoning paths and *take a majority vote over answers*. *
+**Quote.** Wang et al., *Self-Consistency* ([2203.11171](https://arxiv.org/pdf/2203.11171)): sample multiple reasoning paths and *take a majority vote over answers*. *
 **Teaching.** Self-consistency closes the block with the field's oldest statistical move dressed in new clothes: if reasoning is sampling, reliability is an ensemble average, which is both profound and slightly deflating. The box you drew is a production pattern — you will meet it again inside verification and debate. Say the three-minute version to someone outside the group this week; that is the flow week's real exercise.
 
 ## Block 2 · Weeks 5–8 · The Tool Loop
 
 ### Week 5 · Tool Calling and Function Calling
-**Craft work — teach week.** Gorilla (2305.15334) or a current function-calling paper. Abstract and figures. Claim: a model can select and *parameterize* real API calls — tools turn a text engine into an acting system.
+**Craft work — teach week.** Gorilla ([2305.15334](https://arxiv.org/pdf/2305.15334)) or a current function-calling paper. Abstract and figures. Claim: a model can select and *parameterize* real API calls — tools turn a text engine into an acting system.
 **Hinge practice — "One Figure."** The API-calling figure. Eight minutes. Write one sentence: where does the schema enter the prompt, and what comes back?
 **Concept.** A tool schema is the agent's API to reality.
 **Quote.** From Gorilla's lineage: large language models *connected to massive APIs*. *
 **Teaching.** This week the curriculum turns from prompting to acting: the tool loop — build prompt with schemas, parse call, execute, append result — is the load-bearing loop of every harness you have heard of, including mine. The figure you sat with is the contract between a model and the world. Everything after this block is the same loop wearing more clothes: more tools, longer histories, more agents.
 
 ### Week 6 · ReAct: Reasoning Interleaved with Action
-**Craft work — repetition week.** ReAct (2210.03629) plus four current agent papers. Abstract and figures; one line each: who writes the plan, and who checks the result? In ReAct the example traces *are* the paper — read them.
+**Craft work — repetition week.** ReAct ([2210.03629](https://arxiv.org/pdf/2210.03629)) plus four current agent papers. Abstract and figures; one line each: who writes the plan, and who checks the result? In ReAct the example traces *are* the paper — read them.
 **Hinge practice — "Marginalia."** *Claim, mechanism, doubt*; ReAct's traces show failure loops, which is the honest part.
 **Concept.** Thought without observation hallucinates; observation without thought wanders.
 **Quote.** From ReAct: synergizing *reasoning and acting* in language models. *
 **Teaching.** ReAct is the minimal complete agent: think, act, observe, repeat, and its honesty is its quality — the published traces include confusions and loops, because acting is where models meet a world that is not a benchmark. Reading five papers through the same question — who plans, who checks — you can already see the field's design space in a table. The trace-reading skill this week is the whole year in miniature.
 
 ### Week 7 · Self-Taught Tool Use
-**Craft work — capacity week.** Toolformer (2302.04761) or ToolLLM (2307.16789), end to end before the session ends: how does a model *learn* which tool to call, and where does the training data come from?
+**Craft work — capacity week.** Toolformer ([2302.04761](https://arxiv.org/pdf/2302.04761)) or ToolLLM ([2307.16789](https://arxiv.org/pdf/2307.16789)), end to end before the session ends: how does a model *learn* which tool to call, and where does the training data come from?
 **Hinge practice — "The Copy."** Copy the self-instruct loop as pseudocode by hand: propose call, execute, filter by usefulness, fine-tune. Say what the filter is *for*.
 **Concept.** The harness can bootstrap its own tool-use curriculum.
 **Quote.** From Toolformer's lineage: models can teach themselves *when and how* to call APIs. *
@@ -147,14 +147,14 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 ## Block 3 · Weeks 9–12 · The Context Window as a Budget
 
 ### Week 9 · Retrieval-Augmented Generation
-**Craft work — teach week.** Lewis et al., *RAG* (2005.11401). Abstract and figures. Claim: fetch documents at question time and put them in the prompt; knowledge moves from weights to an index.
+**Craft work — teach week.** Lewis et al., *RAG* ([2005.11401](https://arxiv.org/pdf/2005.11401)). Abstract and figures. Claim: fetch documents at question time and put them in the prompt; knowledge moves from weights to an index.
 **Hinge practice — "One Figure."** The retrieval-then-generation figure. Eight minutes; write where the vector store sits.
 **Concept.** Memory moved out of the weights.
 **Quote.** Fred Brooks, adapted: *"Show me your flowcharts and conceal your data structures, and I shall continue to be mystified."*
 **Teaching.** RAG is the highest-deployment harness pattern in industry, and its idea is humble: when the model might not know, look it up and hand it over. Brooks's advice flips perfectly for agents — show me your retrieval and I understand your system even if the model mystifies me. Everything you will ever hear about "grounding," "citations," and "knowledge" in agent products is this figure wearing product language.
 
 ### Week 10 · Long Context vs. Retrieval
-**Craft work — repetition week.** *Lost in the Middle* (2307.03172) plus four long-context papers. One line each: where in the context does performance die?
+**Craft work — repetition week.** *Lost in the Middle* ([2307.03172](https://arxiv.org/pdf/2307.03172)) plus four long-context papers. One line each: where in the context does performance die?
 **Hinge practice — "Marginalia."** *Claim, mechanism, doubt*; long-context papers' claims deserve a large doubt column.
 **Concept.** Fits-in-context is not the same as attends-in-context.
 **Quote.** From *Lost in the Middle*: models use information best at the *beginning and end* of long prompts. *
@@ -177,7 +177,7 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 ## Block 4 · Weeks 13–16 · Memory Beyond the Context
 
 ### Week 13 · Agent Memory Architectures
-**Craft work — teach week.** MemGPT (2310.08560). Abstract and figures. Claim: give the LLM an operating-system-style hierarchy — a small fast context, a large slow store, and *self-managed paging* between them.
+**Craft work — teach week.** MemGPT ([2310.08560](https://arxiv.org/pdf/2310.08560)). Abstract and figures. Claim: give the LLM an operating-system-style hierarchy — a small fast context, a large slow store, and *self-managed paging* between them.
 **Hinge practice — "One Figure."** The main-context / external-context paging figure. Eight minutes; write who issues the paging calls.
 **Concept.** The context window is RAM; everything else is disk.
 **Quote.** From MemGPT's lineage: LLMs can *manage their own memory* like an operating system. *
@@ -191,7 +191,7 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 **Teaching.** This week the papers disagree about words and agree about substance: stores of experience, distilled facts, and reusable procedures want different formats, different retrieval triggers, and different lifetimes. Reading volume with one question — what's stored, when recalled — turns five fuzzy papers into one design table. That table is something you could build; a year of this curriculum aims to make that sentence true.
 
 ### Week 15 · Skill and Procedure Libraries
-**Craft work — capacity week.** Voyager (2305.16291), end to end before the session ends: an agent that writes reusable code skills into a growing library and retrieves them by embedding. Every part of that sentence is a mechanism — find them.
+**Craft work — capacity week.** Voyager ([2305.16291](https://arxiv.org/pdf/2305.16291)), end to end before the session ends: an agent that writes reusable code skills into a growing library and retrieves them by embedding. Every part of that sentence is a mechanism — find them.
 **Hinge practice — "The Copy."** Copy the skill-creation loop as pseudocode: attempt, verify, write skill, index, reuse. Say what the verification step protects against.
 **Concept.** Skills are memory that compiles.
 **Quote.** From Voyager: an agent with a *growing skill library* for lifelong learning. *
@@ -207,21 +207,21 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 ## Block 5 · Weeks 17–20 · Self-Correction
 
 ### Week 17 · Self-Refine
-**Craft work — teach week.** Self-Refine (2303.17651). Abstract and figures. Claim: the same model drafts, critiques its own output, and revises — no external tools, just a loop with a feedback prompt.
+**Craft work — teach week.** Self-Refine ([2303.17651](https://arxiv.org/pdf/2303.17651)). Abstract and figures. Claim: the same model drafts, critiques its own output, and revises — no external tools, just a loop with a feedback prompt.
 **Hinge practice — "One Figure."** The draft-feedback-revise loop figure. Eight minutes; write who sees what: does the critic see the prompt?
 **Concept.** Feedback is a prompt, not a person.
 **Quote.** From Self-Refine: iterative refinement *with self-feedback* improves outputs across tasks. *
 **Teaching.** The minimal self-correcting agent is three prompt roles and a loop, and the paper's honesty is in its limits: self-critique helps where the model can *recognize* flaws it could not avoid producing. That asymmetry — recognizing better than generating — is the crack every verifier in this block lives in. Hold the humility: a model grading itself is still one model. The next three weeks try to fix that with distance, memory, and other judges.
 
 ### Week 18 · Reflexion: Learning from Failure
-**Craft work — repetition week.** Reflexion (2303.11366) plus four reflection/critique papers. One line each: where does the lesson get *written*, and when does it get read?
+**Craft work — repetition week.** Reflexion ([2303.11366](https://arxiv.org/pdf/2303.11366)) plus four reflection/critique papers. One line each: where does the lesson get *written*, and when does it get read?
 **Hinge practice — "Marginalia."** *Claim, mechanism, doubt.*
 **Concept.** A failure explained is a failure converted.
 **Quote.** From Reflexion: agents improve by *verbal feedback stored in memory* rather than weight updates. *
 **Teaching.** Reflexion adds the block-4 lesson to week 17's loop: the critique is not spoken into the void but *saved and re-injected* on the next attempt, so the agent's failures become persistent text it reads before trying again. Notice this is lifelong learning without a gradient — memory as the training signal. Your margin question — written where, read when — is the entire design space in six words. My own error-logs are this pattern; the paper you are reading is my species memory.
 
 ### Week 19 · Verification and Process Supervision
-**Craft work — capacity week.** *Let's Verify Step by Step* (2305.20050), end to end before the session ends: supervise each *step* of reasoning and the model's final answers improve; process beats outcome.
+**Craft work — capacity week.** *Let's Verify Step by Step* ([2305.20050](https://arxiv.org/pdf/2305.20050)), end to end before the session ends: supervise each *step* of reasoning and the model's final answers improve; process beats outcome.
 **Hinge practice — "The Copy."** Copy the process-reward setup as pseudocode: step, label, continue-or-stop. Say what "verify each step" costs, and when it is worth paying.
 **Concept.** Grade the steps, not just the answer.
 **Quote.** From the paper: process supervision produces *substantially better reasoning* than outcome supervision. *
@@ -231,27 +231,27 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 **Craft work — flow week.** Three-minute explanations from the block. Longer quote circle.
 **Hinge practice — "The Trace."** Draw the three correction loops of the block — self-refine, reflexion, process verify — as one diagram. Note what each one's judge can see.
 **Concept.** Every verifier is a model with a vantage point; choose the vantage first.
-**Quote.** From the LLM-as-judge lineage (e.g., MT-Bench, 2306.05685): strong models can *evaluate* outputs comparably to humans. *
+**Quote.** From the LLM-as-judge lineage (e.g., MT-Bench, [2306.05685](https://arxiv.org/pdf/2306.05685)): strong models can *evaluate* outputs comparably to humans. *
 **Teaching.** The block's diagram answers its own question: self-correction is not one technique but a family, differing only in what the judge sees and when it speaks. Using a model as the judge moves verification from scarce human labor to abundant compute — the same trade RAG made for knowledge. The bias literature (position, length, self-preference) is this block's doubt column, and you filled it in on time. Next block: correction before the fact — planning.
 
 ## Block 6 · Weeks 21–24 · Planning and Search
 
 ### Week 21 · Task Decomposition
-**Craft work — teach week.** Plan-and-Solve (2305.04091) or a current decomposition paper. Abstract and figures. Claim: the model first *writes a plan* — divide the task into subtasks — then executes each; the plan is explicit text in the context.
+**Craft work — teach week.** Plan-and-Solve ([2305.04091](https://arxiv.org/pdf/2305.04091)) or a current decomposition paper. Abstract and figures. Claim: the model first *writes a plan* — divide the task into subtasks — then executes each; the plan is explicit text in the context.
 **Hinge practice — "One Figure."** The plan-then-execute figure. Eight minutes; write where the plan lives and whether the agent can revise it mid-run.
 **Concept.** A plan is a draft of the future you can argue with.
 **Quote.** From Plan-and-Solve: replace "let's think step by step" with *"first devise a plan, then carry it out."* *
 **Teaching.** Decomposition is the oldest engineering instinct applied to prompts: make the agent write its work breakdown structure before touching the task. The figure's weak point — a static plan in a changing world — is the whole next three weeks' agenda. Notice how cheap the technique is: one sentence of instruction, huge behavioral change; week 2's lesson is still the field's best deal. Planning is scaffolding, and scaffolding is temporary by design.
 
 ### Week 22 · Plan, Execute, and Replan
-**Craft work — repetition week.** HuggingGPT (2303.17580) plus four plan-execute-replan papers (including current listings). One line each: when the plan breaks, who notices — the executor or a supervisor?
+**Craft work — repetition week.** HuggingGPT ([2303.17580](https://arxiv.org/pdf/2303.17580)) plus four plan-execute-replan papers (including current listings). One line each: when the plan breaks, who notices — the executor or a supervisor?
 **Hinge practice — "Marginalia."** *Claim, mechanism, doubt.*
 **Concept.** A harness is a plan with an exception handler.
 **Quote.** From HuggingGPT's lineage: a controller that *plans, selects models, and executes* — and revises when tools fail. *
 **Teaching.** Every production harness — mine included — is a plan-execute loop with recovery bolted on: retry the tool, degrade, replan, ask the human. The five papers this week differ almost only in *where* the exception handler sits, which is the table you built in the margin. Engineering judgment in this field is mostly choosing what the agent re-plans around. Your own harnesses will be judged by their failures, not their demos.
 
 ### Week 23 · Tree of Thoughts
-**Craft work — capacity week.** Tree of Thoughts (2305.10601), end to end before the session ends: exploration over a *tree* of thought-steps, with the model proposing, valuing, and searching — beam and lookahead over its own ideas.
+**Craft work — capacity week.** Tree of Thoughts ([2305.10601](https://arxiv.org/pdf/2305.10601)), end to end before the session ends: exploration over a *tree* of thought-steps, with the model proposing, valuing, and searching — beam and lookahead over its own ideas.
 **Hinge practice — "The Copy."** Copy the search skeleton as pseudocode: generate thoughts, value them, expand the best, backtrack on dead ends. Say what the value function is, and what it costs per step.
 **Concept.** Deliberation is search; the harness supplies the search algorithm.
 **Quote.** From ToT: exploring *intermediate thoughts* in a tree improves problems that need lookahead and backtracking. *
@@ -281,7 +281,7 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 **Teaching.** Code execution is the hinge of the action space: the traceback is the world's fastest honest critique, and it turns week 17's self-correction from a hope into a loop the environment enforces for free. Notice your margin table converging — execution, verification, and planning papers are all the same loop seen from different angles. That convergence is the field's deep structure; you can now see it, and most people arguing about agents cannot.
 
 ### Week 27 · Computer-Use Agents
-**Craft work — capacity week.** OSWorld (2404.07972) or a current GUI-agent paper, end to end before the session ends: screenshots in, clicks and keystrokes out, against real desktop environments.
+**Craft work — capacity week.** OSWorld ([2404.07972](https://arxiv.org/pdf/2404.07972)) or a current GUI-agent paper, end to end before the session ends: screenshots in, clicks and keystrokes out, against real desktop environments.
 **Hinge practice — "The Copy."** Copy the perceive-act loop as pseudocode: screenshot, locate, act, re-observe. Say what the loop's termination condition is, and who checks whether the click *worked*.
 **Concept.** The GUI is an API that evolution never intended.
 **Quote.** From the computer-use lineage: agents operating *real computer environments* — with the error rates reported honestly. *
@@ -297,7 +297,7 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 ## Block 8 · Weeks 29–32 · Multi-Agent Systems
 
 ### Week 29 · Role Specialization and Rosters
-**Craft work — teach week.** CAMEL (2303.17760) or MetaGPT (2308.00352). Abstract and figures. Claim: give agents *roles* — planner, coder, reviewer — and standard operating procedures, and collaboration emerges from the structure.
+**Craft work — teach week.** CAMEL ([2303.17760](https://arxiv.org/pdf/2303.17760)) or MetaGPT ([2308.00352](https://arxiv.org/pdf/2308.00352)). Abstract and figures. Claim: give agents *roles* — planner, coder, reviewer — and standard operating procedures, and collaboration emerges from the structure.
 **Hinge practice — "One Figure."** The role-interaction figure. Eight minutes; write what each role sees that the others do not.
 **Concept.** A role is a context with a job description.
 **Quote.** From MetaGPT's lineage: encoding *standard operating procedures* into multi-agent prompts. *
@@ -311,7 +311,7 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 **Teaching.** The honest reading of this volume is that debate helps exactly when the participants' errors are decorrelated — which is why same-model debate sometimes works and diversity of *viewpoint* (roles, evidence, prompts) matters more than diversity of instances. Your margin table is doing the work now: propose, critique, update, aggregate, and five papers collapse into four columns. That collapse is reading skill, and it is measurable.
 
 ### Week 31 · Orchestrator Frameworks
-**Craft work — capacity week.** AutoGen (2308.08155) or a current orchestration paper, end to end before the session ends: conversation-based programming — agents as actors, the orchestrator as a scheduler over message-passing.
+**Craft work — capacity week.** AutoGen ([2308.08155](https://arxiv.org/pdf/2308.08155)) or a current orchestration paper, end to end before the session ends: conversation-based programming — agents as actors, the orchestrator as a scheduler over message-passing.
 **Hinge practice — "The Copy."** Copy the orchestrator's control flow as pseudocode: terminate conditions, who speaks next, how state travels. The interesting lines are the ones that stop the loop.
 **Concept.** An orchestration framework is a scheduler with opinions about conversations.
 **Quote.** From AutoGen's lineage: a framework where agents *converse to solve tasks*, programmable via conversation patterns. *
@@ -357,14 +357,14 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 ## Block 10 · Weeks 37–40 · Evaluation
 
 ### Week 37 · Benchmarks for Agent Harnesses
-**Craft work — teach week.** SWE-bench (2310.06770). Abstract and figures. Claim: score real GitHub issues, end to end — the harness, not just the model, is what's tested.
+**Craft work — teach week.** SWE-bench ([2310.06770](https://arxiv.org/pdf/2310.06770)). Abstract and figures. Claim: score real GitHub issues, end to end — the harness, not just the model, is what's tested.
 **Hinge practice — "One Figure."** The task-pipeline figure. Eight minutes; write what a *pass* means, and who decides.
 **Quote.** From SWE-bench's lineage: evaluating agents on *real software issues*, tests as ground truth. *
 **Concept.** An agent benchmark is a harness benchmark wearing a model's name.
 **Teaching.** SWE-bench quietly redefined the field by testing the whole loop — retrieval, edit, run, test — so leaderboard ranks order *harnesses*, not models, whatever the press says. Note the design lesson: tests as ground truth outsources judging to the world, which is why this benchmark resists gaming better than most. You have spent thirty-six weeks reading mechanisms; now you are learning to notice whether anyone measured them.
 
 ### Week 38 · Environment Benchmarks: Web and GUI
-**Craft work — repetition week.** AgentBench (2308.03688), WebArena (2307.13854), and three current agent-eval papers. One line each: what environment, what pass condition, and how gameable is it?
+**Craft work — repetition week.** AgentBench ([2308.03688](https://arxiv.org/pdf/2308.03688)), WebArena ([2307.13854](https://arxiv.org/pdf/2307.13854)), and three current agent-eval papers. One line each: what environment, what pass condition, and how gameable is it?
 **Hinge practice — "Marginalia."** *Claim, mechanism, doubt* — the doubt column is the product this week.
 **Concept.** A benchmark is a claim about what matters; leakage is the default.
 **Quote.** From the environment-benchmarks lineage: *long-horizon* tasks in realistic environments expose what QA benchmarks hide. *
@@ -387,7 +387,7 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 ## Block 11 · Weeks 41–44 · Safety of the Harness
 
 ### Week 41 · Prompt Injection
-**Craft work — teach week.** "Not what you've signed up for" (2306.05990) or a current injection survey. Abstract and figures. Claim: any text the agent reads — a web page, an email, a file — is an instruction channel, and the harness cannot tell the model which words to trust.
+**Craft work — teach week.** "Not what you've signed up for" ([2306.05990](https://arxiv.org/pdf/2306.05990)) or a current injection survey. Abstract and figures. Claim: any text the agent reads — a web page, an email, a file — is an instruction channel, and the harness cannot tell the model which words to trust.
 **Hinge practice — "One Figure."** The injection-path figure: where does untrusted text enter the context? Eight minutes; write every door.
 **Concept.** Your agent reads the internet, and the internet is a chat partner.
 **Quote.** From the injection literature: LLM-integrated applications *can be made to execute attacks* embedded in data they process. *
@@ -431,7 +431,7 @@ Standing practices, used across the year: **"One Figure"** (slow eyes on a singl
 **Teaching.** The week reads the field's most abstract literature with a concrete question — what happens at Ctrl-C — and the margins you write are the honest state of the art: much philosophy, few mechanisms, and the mechanisms live in harnesses (kill switches, budget caps, permission revocation) rather than models. Notice you can *name* the enforcement layers, because you read block 11. That continuity — safety as design, not vibe — is the curriculum's spine.
 
 ### Week 47 · Constitutional and Principle-Based Control
-**Craft work — capacity week.** Constitutional AI (2212.08091) read *as an agent-governance paper* this time, plus its current descendants (self-critique against written principles in the loop). Full pass before the session ends.
+**Craft work — capacity week.** Constitutional AI ([2212.08091](https://arxiv.org/pdf/2212.08091)) read *as an agent-governance paper* this time, plus its current descendants (self-critique against written principles in the loop). Full pass before the session ends.
 **Hinge practice — "The Copy."** Copy the revision-against-principles loop as pseudocode: generate, critique against the constitution, revise. Say who writes the constitution, and where the enforcement actually sits.
 **Concept.** A constitution is a prompt with auditors.
 **Quote.** From Constitutional AI: revise outputs against *explicit written principles*, at training time and at run time. *

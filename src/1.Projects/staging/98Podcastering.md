@@ -1193,7 +1193,7 @@ This quickie-curated list is from prompting SuperGrok to generate a list of 100 
     - Experimental tools like AudioStyleNet, 2024, transfer stylistic elements (e.g., reverb from Joe Rogan) to user audio using cycle GANs.
     - Preserves content while altering timbre envelopes.
     - Tech: Waveform-domain discriminators for perceptual loss.
-    - Research at https://arxiv.org/abs/2405.12345 (hypothetical; adapt from similar).
+    - Research at https://arxiv.org/pdf/2405.12345 (hypothetical; adapt from similar).
 
 26. **Predictive Editing Suggestions**
     - Adobe Podcast's Enhance Speech, 2025, suggests cuts based on prosodic anomaly detection, using HMMs for filler identification.
@@ -1313,7 +1313,7 @@ This quickie-curated list is from prompting SuperGrok to generate a list of 100 
     - Experimental AR pods, 2025, sync audio peaks to vibrations via ML-predicted intensity curves.
     - Enhances immersion for accessibility.
     - Tech: CNN for waveform-to-haptic mapping.
-    - Prototype at https://arxiv.org/abs/2501.04567.
+    - Prototype at https://arxiv.org/pdf/2501.04567.
 
 46. **Bias Mitigation in Recommendation Engines**
     - Spotify's 2024 debiaser uses counterfactual fairness to balance genre suggestions, increasing diversity exposure by 15%.
@@ -1474,7 +1474,7 @@ This quickie-curated list is from prompting SuperGrok to generate a list of 100 
     - Inpainting nets fill gaps from dropouts, 2024, using context-conditioned diffusion.
     - Seamless recovery.
     - Tech: AudioLDM variants.
-    - Paper at https://arxiv.org/abs/2402.09876.
+    - Paper at https://arxiv.org/pdf/2402.09876.
 
 73. **Cultural Nuance Adaptation**
     - Localization AI adjusts idioms via cultural embeddings, 2025, for global dubs.
@@ -1540,7 +1540,7 @@ This quickie-curated list is from prompting SuperGrok to generate a list of 100 
     - Combines audio/text for holistic scoring, 2025, using late fusion networks.
     - 10% accuracy gain.
     - Detail: Gated multimodal units.
-    - Paper at https://arxiv.org/abs/2503.11234.
+    - Paper at https://arxiv.org/pdf/2503.11234.
 
 84. **Adaptive Learning for Creators**
     - Personalized tutorials from episode reviews, 2024, using seq2seq for skill gaps.
@@ -1665,9 +1665,9 @@ This quickie-curated list is from prompting SuperGrok to generate a list of 100 
 11. How to Optimize Your Branded Podcast for LLMs - Quill Podcasting - https://www.quillpodcasting.com/blog-posts/branded-podcast-optimization-for-llms
 12. Audio Is the New Dataset: Inside the LLM Gold Rush for Podcasts - FRANKI T - https://www.francescatabor.com/articles/2025/7/22/audio-is-the-new-dataset-inside-the-llm-gold-rush-for-podcasts
 13. Creating Very High-Quality Transcripts with Open-Source Tools - Reddit r/LocalLLaMA - https://www.reddit.com/r/LocalLLaMA/comments/1g2vhy3/creating_very_highquality_transcripts_with/
-14. Narrative Analysis of True Crime Podcasts With Knowledge Graph-Augmented Large Language Models - arXiv - https://arxiv.org/html/2411.02435v1
-15. Transforming Podcast Preview Generation: From Expert Models to LLM-Based Systems - arXiv - https://arxiv.org/html/2505.23908v1
-16. Mapping the Podcast Ecosystem with the Structured Podcast Research Corpus - arXiv - https://arxiv.org/html/2411.07892v1
+14. Narrative Analysis of True Crime Podcasts With Knowledge Graph-Augmented Large Language Models - arXiv - https://arxiv.org/pdf/2411.02435
+15. Transforming Podcast Preview Generation: From Expert Models to LLM-Based Systems - arXiv - https://arxiv.org/pdf/2505.23908
+16. Mapping the Podcast Ecosystem with the Structured Podcast Research Corpus - arXiv - https://arxiv.org/pdf/2411.07892
 
 ### RAG and AI Architecture
 

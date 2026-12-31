@@ -417,7 +417,7 @@ The one structural rule: **reading happens before writing, and writing happens b
 
 ### Week 1 · 23–28 Nov · Traces are not enough
 
-**Read.** PROV-AGENT §1–2 (<https://arxiv.org/abs/2508.02866>); survey §1 (<https://arxiv.org/abs/2606.04990>).
+**Read.** PROV-AGENT §1–2 (<https://arxiv.org/pdf/2508.02866>); survey §1 (<https://arxiv.org/pdf/2606.04990>).
 
 **Contradiction to hunt.** "Provenance makes agents accountable" versus "provenance records only what the schema anticipated".
 
@@ -429,7 +429,7 @@ The one structural rule: **reading happens before writing, and writing happens b
 
 ### Week 2 · 30 Nov–5 Dec · The arrow is not the cause
 
-**Read.** W3C PROV Primer (<https://www.w3.org/TR/prov-primer/>); PROV-AGENT §3 (<https://arxiv.org/abs/2508.02866>).
+**Read.** W3C PROV Primer (<https://www.w3.org/TR/prov-primer/>); PROV-AGENT §3 (<https://arxiv.org/pdf/2508.02866>).
 
 **Contradiction to hunt.** `wasInformedBy` as an accountability mechanism versus as a causal claim in disguise.
 
@@ -453,7 +453,7 @@ The one structural rule: **reading happens before writing, and writing happens b
 
 ### Week 4 · 14–19 Dec · Reconstruction is not explanation
 
-**Read.** Flowcept query/analysis docs (<https://flowcept.readthedocs.io/>); survey §3 (<https://arxiv.org/abs/2606.04990>).
+**Read.** Flowcept query/analysis docs (<https://flowcept.readthedocs.io/>); survey §3 (<https://arxiv.org/pdf/2606.04990>).
 
 **Contradiction to hunt.** "Root cause found" versus "first anomaly located".
 
@@ -465,7 +465,7 @@ The one structural rule: **reading happens before writing, and writing happens b
 
 ### Week 5 · 21–26 Dec · The evidence gap
 
-**Read.** Survey §§5–6 (<https://arxiv.org/abs/2606.04990>); PROV-AGENT §7 (<https://arxiv.org/abs/2508.02866>).
+**Read.** Survey §§5–6 (<https://arxiv.org/pdf/2606.04990>); PROV-AGENT §7 (<https://arxiv.org/pdf/2508.02866>).
 
 **Contradiction to hunt.** Accountability versus unfalsifiability: a trace can prove what ran, never why a claim was accepted.
 
@@ -481,7 +481,7 @@ The one structural rule: **reading happens before writing, and writing happens b
 
 ### Week 6 · 28 Dec–2 Jan · Partially known graphs
 
-**Read.** *A Crash Course in Good and Bad Controls* (<https://arxiv.org/abs/2103.06108>); Pearl/Glymour/Jewell companion (<http://bayes.cs.ucla.edu/PRIMER/>).
+**Read.** *A Crash Course in Good and Bad Controls* (<https://arxiv.org/pdf/2103.06108>); Pearl/Glymour/Jewell companion (<http://bayes.cs.ucla.edu/PRIMER/>).
 
 **Contradiction to hunt.** "The provenance graph is the DAG" versus "the DAG is a set of assumptions including ones you cannot observe".
 
@@ -529,7 +529,7 @@ The one structural rule: **reading happens before writing, and writing happens b
 
 ### Week 10 · 25–30 Jan · The causal audit
 
-**Read.** PROV-AGENT, full (<https://arxiv.org/abs/2508.02866>); survey, conclusion (<https://arxiv.org/abs/2606.04990>).
+**Read.** PROV-AGENT, full (<https://arxiv.org/pdf/2508.02866>); survey, conclusion (<https://arxiv.org/pdf/2606.04990>).
 
 **Contradiction to hunt.** The paper's causal language versus the evidence it presents.
 
@@ -976,7 +976,7 @@ causal-engineering/
 ## 1. Source record (`corpus/index.jsonl`)
 
 ```json
-{"citekey":"prov-agent-2025","url":"https://arxiv.org/abs/2508.02866","sha256":"3f9c…","fetched_at":"2026-11-23T18:04:11Z","content_type":"application/pdf","licence":"arXiv-default","etag":null,"last_modified":null,"path":"corpus/3f9c….pdf"}
+{"citekey":"prov-agent-2025","url":"https://arxiv.org/pdf/2508.02866","sha256":"3f9c…","fetched_at":"2026-11-23T18:04:11Z","content_type":"application/pdf","licence":"arXiv-default","etag":null,"last_modified":null,"path":"corpus/3f9c….pdf"}
 ```
 
 | Field | Why it must exist |
@@ -1104,7 +1104,7 @@ If step 4 produces nothing for three sources in a row, the reading list has drif
 |---|---|
 | **Prerequisites** | Python fluency; basic probability (conditional independence, expectation); command line and Docker. No prior causal inference or provenance background required. |
 | **Software** | Python 3.10+, Flowcept, Docker (Redis + MongoDB or LMDB), LangGraph or a minimal agent loop, Jupyter, dagitty, causaloptim (R) or a Python bounds implementation |
-| **Core texts** | W3C PROV Primer; PROV-AGENT (arXiv 2508.02866); Flowcept docs; Pearl/Glymour/Jewell *Primer*; Hernán & Robins *Causal Inference: What If*; the evidence-tracing survey (arXiv 2606.04990) |
+| **Core texts** | W3C PROV Primer; PROV-AGENT (arXiv [2508.02866](https://arxiv.org/pdf/2508.02866)); Flowcept docs; Pearl/Glymour/Jewell *Primer*; Hernán & Robins *Causal Inference: What If*; the evidence-tracing survey (arXiv [2606.04990](https://arxiv.org/pdf/2606.04990)) |
 | **Assessment** | Provenance audit 15% · identification exercises 20% · causal audit 10% · final project 40% · labs and peer review 15% |
 
 > **Core constraint, stated once and enforced throughout.** This course does **not** claim that provenance tooling performs causal inference. It teaches you to separate **provenance reconstruction** — what happened, and what depended on what — from **causal identification** — what would have happened under intervention, which requires statistical assumptions no trace can supply. The two are complementary and not substitutable. Every assessment penalises conflating them.
@@ -1158,7 +1158,7 @@ Although Pearl and Rubin historically debated which formalism was more fundament
 
 ## 4. Why This Matters for Causal Engineering [in AI]
 
-Standard observability and provenance tools (such as [Flowcept](https://flowcept.readthedocs.io/) or [PROV-AGENT](https://arxiv.org/abs/2508.02866)) record **dependency**—they tell you *what* inputs flowed into *what* outputs. However, a trace alone cannot tell you:
+Standard observability and provenance tools (such as [Flowcept](https://flowcept.readthedocs.io/) or [PROV-AGENT](https://arxiv.org/pdf/2508.02866)) record **dependency**—they tell you *what* inputs flowed into *what* outputs. However, a trace alone cannot tell you:
 
 1. **Confounding:** Did a bad tool output cause the agent to fail, or did a confusing user prompt cause *both* a bad tool query and a bad final answer?
 2. **Counterfactual Sensitivity:** If you intervened and swapped out a retrieved document mid-run, would the LLM actually change its final response, or would its parametric weights ignore the context?
@@ -1229,7 +1229,7 @@ The study hour follows a fixed rhythm, and the rhythm is part of the pedagogy:
 
 **Lab.** Instrument the provided LangGraph agent. Capture model invocations and tool tasks, export the graph, and verify `agent_id` linkage across the whole run. Break the linkage deliberately, then fix it.
 
-**Read.** Flowcept documentation (instrumentation and storage); Flowcept paper (e-Science 2023, arXiv 2308.09004).
+**Read.** Flowcept documentation (instrumentation and storage); Flowcept paper (e-Science 2023, arXiv [2308.09004](https://arxiv.org/pdf/2308.09004)).
 
 **Engineering note.** Decorator and adapter names track a fast-moving project. If a name in this syllabus does not exist in the installed version, the documentation is authoritative and the syllabus is the bug — say so in your lab report.
 
@@ -1265,7 +1265,7 @@ The study hour follows a fixed rhythm, and the rhythm is part of the pedagogy:
 
 **Lab.** Draw the DAG for a two-step retrieval→generation agent. Mark provenance-observed edges versus causal assumptions. Identify the open back-door paths and say which confounder you cannot measure.
 
-**Read.** *A Crash Course in Good and Bad Controls* (arXiv 2103.06108); Pearl/Glymour/Jewell *Primer*, first chapters.
+**Read.** *A Crash Course in Good and Bad Controls* (arXiv [2103.06108](https://arxiv.org/pdf/2103.06108)); Pearl/Glymour/Jewell *Primer*, first chapters.
 
 **Honesty checkpoint.** If your DAG has no unobserved variables, you have drawn a wish, not a model.
 
@@ -1381,13 +1381,13 @@ Full rubrics: `reference/ASSESSMENT.md`.
 
 ## Materials
 
-- **PROV-AGENT** — Souza et al., *Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows*, IEEE eScience 2025. <https://arxiv.org/abs/2508.02866>
-- **Flowcept** — documentation <https://flowcept.readthedocs.io/>; source <https://github.com/ORNL/flowcept>; paper <https://arxiv.org/abs/2308.09004>
-- **Survey** — *From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents*. <https://arxiv.org/abs/2606.04990>
+- **PROV-AGENT** — Souza et al., *Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows*, IEEE eScience 2025. <https://arxiv.org/pdf/2508.02866>
+- **Flowcept** — documentation <https://flowcept.readthedocs.io/>; source <https://github.com/ORNL/flowcept>; paper <https://arxiv.org/pdf/2308.09004>
+- **Survey** — *From Agent Traces to Trust: A Survey of Evidence Tracing and Execution Provenance in LLM Agents*. <https://arxiv.org/pdf/2606.04990>
 - **W3C PROV** — Primer <https://www.w3.org/TR/prov-primer/>; ontology <https://www.w3.org/TR/prov-o/>
 - **Pearl, Glymour & Jewell**, *Causal Inference in Statistics: A Primer* — companion material <http://bayes.cs.ucla.edu/PRIMER/>
 - **Hernán & Robins**, *Causal Inference: What If* — free book <https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/>
-- **Cinelli, Forney & Pearl**, *A Crash Course in Good and Bad Controls* <https://arxiv.org/abs/2103.06108>
+- **Cinelli, Forney & Pearl**, *A Crash Course in Good and Bad Controls* <https://arxiv.org/pdf/2103.06108>
 - **dagitty** <https://www.dagitty.net/> · **DoWhy** <https://www.pywhy.org/dowhy/> · **causaloptim** <https://cran.r-project.org/web/packages/causaloptim/>
 
 Annotated bibliography with "read this for X": `reference/READINGS.md`.
@@ -1605,7 +1605,7 @@ Every workshop has a concrete deliverable ... there's no "just watch some YouTub
 
 Recent controlled studies show that fixed iteration is frequently wasteful and can be actively harmful:
 
-- In the Semantic Early-Stopping study (arXiv:2606.27009, open implementation at SahilShrivastava-Dev/semantic-halting-problem), on HotpotQA multi-hop RAG, **iteration did not improve measured Information Score—it slightly hurt it**. The single best practical policy was `fixed_k1` (return the first grounded draft): ~86% token reduction versus `max_iterations` while matching or exceeding quality. A judge-free semantic stopper (cosine distance on local embeddings with patience window \(k=2\)) cut operational tokens ~38% at parity quality. The full quality-gated variant was counterproductive because per-round LLM judging dominated cost. An oracle that picks the best intermediate round still beats practical policies by a large margin (+0.115 Information Score), confirming that “when to stop” is relatively easy while “which round is best” remains open. The authors note a benchmark caveat: HotpotQA answers are short and often answerable from one draft, so long-form generation tasks are needed to test whether iteration ever accrues value.
+- In the Semantic Early-Stopping study (arXiv:[2606.27009](https://arxiv.org/pdf/2606.27009), open implementation at SahilShrivastava-Dev/semantic-halting-problem), on HotpotQA multi-hop RAG, **iteration did not improve measured Information Score—it slightly hurt it**. The single best practical policy was `fixed_k1` (return the first grounded draft): ~86% token reduction versus `max_iterations` while matching or exceeding quality. A judge-free semantic stopper (cosine distance on local embeddings with patience window \(k=2\)) cut operational tokens ~38% at parity quality. The full quality-gated variant was counterproductive because per-round LLM judging dominated cost. An oracle that picks the best intermediate round still beats practical policies by a large margin (+0.115 Information Score), confirming that “when to stop” is relatively easy while “which round is best” remains open. The authors note a benchmark caveat: HotpotQA answers are short and often answerable from one draft, so long-form generation tasks are needed to test whether iteration ever accrues value.
 
 - Multi-agent debate literature (including the debate-fatigue hypothesis and work on adaptive stopping) shows non-monotonic quality curves: early rounds improve reasoning, later rounds produce sycophantic conformity, problem drift, or “talk past” a correct answer. Adaptive rules can recover ~98.7% of oracle performance at up to ~50% cost reduction. Related findings indicate that stopping at the first correct prefix can improve accuracy substantially over letting the model continue.
 
@@ -1615,9 +1615,9 @@ These results support a practical rule of thumb: **default to the earliest groun
 
 ## Stronger Algorithmic Approaches Beyond Simple Patience
 
-- **Re-FORC** (Adaptive Reward Prediction for Efficient Chain-of-Thought, ICML 2026, arXiv:2511.02130). A lightweight adapter predicts expected future reward as a function of remaining thinking tokens. Combined with a greedy policy inspired by Pandora’s box / Gittins-index ideas, it enables early stopping of unpromising chains (up to ~24–26% compute reduction versus fixed budgets at maintained accuracy), dynamic model-size selection, and adaptive test-time scaling. It addresses the “which round / how much compute is best” question more directly than pure geometric convergence.
+- **Re-FORC** (Adaptive Reward Prediction for Efficient Chain-of-Thought, ICML 2026, arXiv:[2511.02130](https://arxiv.org/pdf/2511.02130)). A lightweight adapter predicts expected future reward as a function of remaining thinking tokens. Combined with a greedy policy inspired by Pandora’s box / Gittins-index ideas, it enables early stopping of unpromising chains (up to ~24–26% compute reduction versus fixed budgets at maintained accuracy), dynamic model-size selection, and adaptive test-time scaling. It addresses the “which round / how much compute is best” question more directly than pure geometric convergence.
 
-- **REFRAIN** (“Stop When Enough: Adaptive Early-Stopping for Chain-of-Thought Reasoning”, ACL 2026 / arXiv:2510.10103). Training-free two-stage stop discriminator (reflective yet redundant reasoning via semantic similarity + trigger cues) plus a sliding-window Upper Confidence Bound (SW-UCB) multi-armed bandit that adapts thresholds by problem difficulty. Reports 20–55% token reduction while maintaining or improving accuracy across benchmarks and model families, shifting the accuracy–efficiency frontier.
+- **REFRAIN** (“Stop When Enough: Adaptive Early-Stopping for Chain-of-Thought Reasoning”, ACL 2026 / arXiv:[2510.10103](https://arxiv.org/pdf/2510.10103)). Training-free two-stage stop discriminator (reflective yet redundant reasoning via semantic similarity + trigger cues) plus a sliding-window Upper Confidence Bound (SW-UCB) multi-armed bandit that adapts thresholds by problem difficulty. Reports 20–55% token reduction while maintaining or improving accuracy across benchmarks and model families, shifting the accuracy–efficiency frontier.
 
 - **EMS (Efficient Majority-then-Stopping)** and related sequential voting / consensus mechanisms remain among the most practical for multi-agent aggregation: reliability-ordered invocation plus early termination once a majority cannot be overturned yields ~32–35% fewer agents and ~44% fewer tokens at preserved accuracy.
 
@@ -1661,14 +1661,14 @@ Start with the SHP repo + Adaptive Sandbox Fan-Out pattern + one cost/halt MCP f
 
 ### Core Papers
 
-- Semantic Early-Stopping for Iterative LLM Agent Loops (SHP). arXiv:2606.27009. https://arxiv.org/abs/2606.27009  
+- Semantic Early-Stopping for Iterative LLM Agent Loops (SHP). arXiv:[2606.27009](https://arxiv.org/pdf/2606.27009). https://arxiv.org/pdf/2606.27009  
   Open implementation: https://github.com/SahilShrivastava-Dev/semantic-halting-problem
 
-- Re-FORC: Adaptive Reward Prediction for Efficient Chain-of-Thought Reasoning. ICML 2026. arXiv:2511.02130. https://arxiv.org/abs/2511.02130
+- Re-FORC: Adaptive Reward Prediction for Efficient Chain-of-Thought Reasoning. ICML 2026. arXiv:[2511.02130](https://arxiv.org/pdf/2511.02130). https://arxiv.org/pdf/2511.02130
 
-- Stop When Enough: Adaptive Early-Stopping for Chain-of-Thought Reasoning (REFRAIN). ACL 2026. arXiv:2510.10103. https://arxiv.org/abs/2510.10103
+- Stop When Enough: Adaptive Early-Stopping for Chain-of-Thought Reasoning (REFRAIN). ACL 2026. arXiv:[2510.10103](https://arxiv.org/pdf/2510.10103). https://arxiv.org/pdf/2510.10103
 
-- SafeHarbor: Defining Precise Decision Boundaries via Hierarchical Memory-Augmented Guardrail for LLM Agent Safety. ICML 2026. arXiv:2605.05704. https://arxiv.org/abs/2605.05704
+- SafeHarbor: Defining Precise Decision Boundaries via Hierarchical Memory-Augmented Guardrail for LLM Agent Safety. ICML 2026. arXiv:[2605.05704](https://arxiv.org/pdf/2605.05704). https://arxiv.org/pdf/2605.05704
 
 ### Pattern Libraries and Blueprints
 
